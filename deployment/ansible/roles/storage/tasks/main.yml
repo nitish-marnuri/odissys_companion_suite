@@ -1,0 +1,29 @@
+- name: Create a ext4 filesystem on /dev/vdb
+  community.general.filesystem:
+    fstype: ext4
+    dev: /dev/vdb
+
+- name: Create jenkins direcotyr on /mnt
+  ansible.builtin.file:
+    path: /mnt/jenkins
+    state: directory
+    mode: '0755'
+
+- name: Create jenkins tmp directory on /mnt/jenkins/tmp
+  ansible.builtin.file:
+    path: /mnt/jenkins/tmp
+    state: directory
+    mode: '0755'
+
+- name: Create mariadb directory on /mnt/jenkins/mariadb
+  ansible.builtin.file:
+    path: /mnt/jenkins/mariadb
+    state: directory
+    mode: '0755'
+
+- name: Mount /dev/vdb to /mnt/jenkins
+  ansible.posix.mount:
+    path: /mnt/jenkins
+    src: /dev/vdb
+    fstype: ext4
+    state: mounted

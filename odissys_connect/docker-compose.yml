@@ -1,0 +1,35 @@
+services:
+  django_db:
+    image: mariadb:10.6
+    environment:
+      MYSQL_ROOT_PASSWORD: rootroot
+      MYSQL_DATABASE: odissys_connect
+      MYSQL_ROOT_HOST: '%'
+    ports:
+      - "3308:3308"
+    command: --port=3308
+    networks: 
+      - django_network
+ 
+  django_web:
+    build: .
+    ports:
+      - "8000:8000"
+    depends_on:
+     - django_db
+    environment:
+      DB_NAME: odissys_connect
+      DB_USER: root
+      DB_PASSWORD: rootroot 
+      DB_HOST: localhost 
+      DB_PORT: 3308
+      LARAVEL_ADMIN_EMAIL: admin@admin.org
+      LARAVEL_ADMIN_PASSWORD: rootroot
+    env_file:
+      - .env
+    networks:
+      - django_network
+
+networks:
+  django_network:
+    external: true

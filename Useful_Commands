@@ -1,0 +1,5 @@
+Set Env Variable for Node 22:
+    $env:Path = "E:\tools\node-v22.17.1-win-x64;$env:Path"
+
+Generate tree in root directory:
+    powershell -ExecutionPolicy Bypass -File .\generate-tree.ps1

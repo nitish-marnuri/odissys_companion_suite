@@ -1,0 +1,4 @@
+*.pem
+*-openrc.sh
+*.tfstate
+*.tfstate.backup

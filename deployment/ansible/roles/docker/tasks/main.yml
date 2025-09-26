@@ -1,0 +1,37 @@
+- name: Create project directory
+  ansible.builtin.file:
+    path: /tmp/jenkins
+    state: directory
+    mode: '0755'
+
+- name: Clone repository with docker-compose.yml for pipeline
+  ansible.builtin.git:
+    repo: https://{{ gitlab_username }}:{{ gitlab_token }}@git.cardiff.ac.uk/d1656298/odissys.git
+    dest: /opt/jenkins-pipeline
+    version: release/sprint-5
+  register: output
+  when: environment_type == "pipeline"
+
+- name: Clone repository with docker-compose.yml for webstack
+  ansible.builtin.git:
+    repo: https://{{ gitlab_username }}:{{ gitlab_token }}@git.cardiff.ac.uk/d1656298/odissys.git
+    dest: /opt/webstack
+    version: release/sprint-5
+  register: output
+  when: environment_type == "webstack"
+
+- name: Run Docker compose file for pipeline
+  community.docker.docker_compose_v2:
+    project_src: /opt/jenkins-pipeline/deployment/applications/pipeline
+  register: output
+  environment:
+    ANSIBLE_STDOUT_CALLBACK: debug
+  when: environment_type == "pipeline"
+
+- name: Run Docker compose file for webstack
+  community.docker.docker_compose_v2:
+    project_src: /opt/webstack
+  register: output
+  environment:
+    ANSIBLE_STDOUT_CALLBACK: debug
+  when: environment_type == "webstack"

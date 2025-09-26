@@ -1,0 +1,84 @@
+{
+    "name": "ellgreen/sonder",
+    "type": "project",
+    "description": "The Baxter Project - Sonder",
+    "keywords": ["sonder", "baxter project"],
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "arielmejiadev/larapex-charts": "^8.1",
+        "blade-ui-kit/blade-heroicons": "^2.0",
+        "guzzlehttp/guzzle": "^7.0.1",
+        "kyslik/column-sortable": "^7.0",
+        "laravel/framework": "^10.0",
+        "laravel/sanctum": "^3.3",
+        "laravel/tinker": "^2.5",
+        "livewire/livewire": "^2.10"
+    },
+    "require-dev": {
+        "barryvdh/laravel-debugbar": "^3.9",
+        "doctrine/dbal": "^3.3",
+        "fakerphp/faker": "^1.9.1",
+        "laravel/breeze": "^1.7",
+        "laravel/pint": "^1.6",
+        "laravel/sail": "^1.0.1",
+        "mockery/mockery": "^1.4.4",
+        "nunomaduro/collision": "^6.1",
+        "nunomaduro/larastan": "^2.0",
+        "pestphp/pest": "^1.22",
+        "pestphp/pest-plugin-laravel": "^1.4",
+        "phpunit/phpunit": "^9.5.28",
+        "spatie/laravel-ignition": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/",
+            "Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi"
+        ],
+        "post-update-cmd": [
+            "@php artisan vendor:publish --tag=laravel-assets --ansi --force"
+        ],
+        "post-root-package-install": [
+            "@php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+        ],
+        "post-create-project-cmd": [
+            "@php artisan key:generate --ansi"
+        ],
+        "check": [
+            "@pint",
+            "@larastan",
+            "@test"
+        ],
+        "pint": "@php vendor/bin/pint",
+        "test": "@php vendor/bin/pest",
+        "coverage": "@php vendor/bin/pest --coverage",
+        "larastan": "@php vendor/bin/phpstan analyse"
+    },
+    "extra": {
+        "laravel": {
+            "dont-discover": []
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

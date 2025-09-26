@@ -1,0 +1,44 @@
+services:
+  mariadb:
+    container_name: laravel_db
+    image: mariadb:10.6
+    environment:
+      MYSQL_ROOT_PASSWORD: rootroot
+      MYSQL_DATABASE: odissys
+      MYSQL_ROOT_HOST: '%'
+    ports:
+      - "3307:3306"
+    networks:
+      - laravel_network
+
+  php:
+    container_name: laravel_web
+    build:
+      target: dev
+      args:
+        HOST_UID: $HOST_UID
+        HOST_GID: $HOST_GID
+        HOST_USER: $USER
+    environment:
+      DB_HOST: mariadb
+      DB_PORT: 3306
+      DB_NAME: odissys
+      DB_USER: root
+      DB_PASSWORD: rootroot
+    ports:
+      - "80:80"
+    volumes:
+      - ".:/var/www"
+    restart: unless-stopped
+    command: sleep infinity
+    healthcheck:
+      disable: true
+    depends_on:
+      - mariadb
+    networks:
+      - laravel_network
+
+networks:
+  laravel_network:
+    external: true
+

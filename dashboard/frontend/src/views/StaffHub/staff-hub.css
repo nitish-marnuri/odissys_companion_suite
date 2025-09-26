@@ -1,0 +1,63 @@
+/* Staff Hub theme – scoped, minimal, no external frameworks. */
+
+:root {
+  --sh-bg: #f8fafc; /* page bg */
+  --sh-text: #111827; /* gray-900 */
+  --sh-muted: #6b7280; /* gray-500 */
+  --sh-border: #e5e7eb; /* gray-200 */
+  --sh-card-bg: #ffffff;
+  --sh-card-border: #e5e7eb;
+  --sh-card-shadow: 0 1px 2px rgba(0,0,0,0.05);
+  --sh-accent: #111827; /* buttons bg */
+  --sh-accent-contrast: #e5e7eb; /* buttons text */
+  --sh-accent-border: #1f2937; /* gray-800 */
+}
+
+.sh-container { padding: 24px; background: var(--sh-bg); min-height: 100%; color: var(--sh-text); }
+.sh-page-title { font-size: 1.6rem; font-weight: 700; margin: 0 0 12px; color: var(--sh-text); }
+.sh-page-subtext { max-width: 760px; line-height: 1.5; color: #374151; }
+
+.sh-subnav { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 16px; }
+.sh-subnav a { color: #1f2937; text-decoration: none; border-bottom: 1px solid transparent; padding-bottom: 2px; }
+.sh-subnav a:hover { border-color: #9ca3af; }
+.sh-subnav a.active { border-color: #111827; font-weight: 700; }
+
+.sh-gk { margin-top: 20px; }
+.sh-gk h2 { font-size: 1.1rem; margin: 0 0 8px; }
+.sh-gk .sh-gk-desc { font-size: 0.9rem; color: #555; max-width: 640px; }
+
+.sh-btn { font-size: 12px; padding: 6px 10px; border-radius: 6px; cursor: pointer; text-decoration: none; display: inline-block; }
+.sh-btn--primary { border: 1px solid var(--sh-accent-border); background: var(--sh-accent); color: var(--sh-accent-contrast); }
+.sh-btn--ghost { border: 1px solid var(--sh-border); background: #fafafa; color: #1f2937; }
+.sh-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.sh-card { background: var(--sh-card-bg); border: 1px solid var(--sh-card-border); border-radius: 12px; padding: 16px; box-shadow: var(--sh-card-shadow); }
+.sh-card__header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.sh-card__title { margin: 0; font-weight: 700; color: var(--sh-text); }
+.sh-card__meta { font-size: 12px; color: var(--sh-muted); }
+.sh-card__list { display: grid; gap: 8px; }
+.sh-card__row { display: flex; align-items: center; justify-content: space-between; border: 1px solid var(--sh-border); border-radius: 8px; padding: 8px 12px; }
+
+.sh-badge { padding: 2px 8px; border-radius: 9999px; font-size: 12px; font-weight: 700; border: 1px solid transparent; }
+.sh-badge--active { color: #16a34a; background: #dcfce7; border-color: #86efac; }
+.sh-badge--dormant { color: #4b5563; background: #e5e7eb; border-color: #d1d5db; }
+.sh-badge--red { color: #991b1b; background: #fee2e2; border-color: #fecaca; }
+.sh-badge--amber { color: #92400e; background: #fef3c7; border-color: #fde68a; }
+.sh-badge--green { color: #065f46; background: #d1fae5; border-color: #a7f3d0; }
+
+.sh-grid-5 { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.sh-stat { padding: 16px; border-radius: 8px; background: #111827; color: #e5e7eb; border: 1px solid #1f2937; }
+.sh-stat__label { font-size: 12px; color: #9ca3af; }
+.sh-stat__value { font-size: 28px; font-weight: 700; }
+
+.sh-help { margin-top: 20px; font-size: 12px; color: #666; }
+
+.sh-empty { color: #6b7280; }
+.sh-error { color: #991b1b; }
+
+.sh-field { margin-bottom: 6px; }
+.sh-field__label { font-size: 12px; color: #374151; }
+.sh-field__value { white-space: pre-wrap; border: 1px solid var(--sh-border); border-radius: 6px; padding: 8px; background: #fafafa; }
+
+.sh-controls { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+.sh-input { margin-left: 6px; padding: 4px 6px; border: 1px solid var(--sh-border); border-radius: 6px; width: 90px; }

@@ -1,0 +1,1001 @@
+id,name,postcode,sector,type,medium,aln,local_authority,religious_charter,subscribed,status,school_number
+1,Adamsdown Primary,CF24 0JF,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Inactive,6602157
+2,Bassaleg School,NP10 8NF,Secondary,Secondary,English,0,Newport,,0,Inactive,6612011
+3,Bryncelynnog Comprehensive School,CF38 2AE,Secondary,Secondary,English,0,Rhondda Cynon Taf,,0,Active,6612221
+4,Brynmawr Foundation School,NP23 4XT,Secondary,Secondary,English,0,Blaenau Gwent,,0,Inactive,6613010
+5,Cardiff High School,CF23 6WG,Secondary,Secondary,English,0,Cardiff,,0,Active,6622103
+6,Cardiff West Community High School,CF5 5XP,Secondary,Secondary,English,0,Cardiff,,0,Active,6622111
+7,Castle Park Primary School,NP26 4HN,Primary,Infants & Juniors,English,0,Monmouthshire,,0,Inactive,6622221
+8,Radyr Comprehensive School,CF15 8XG,Secondary,Secondary,English,0,Cardiff,,0,Inactive,6702076
+9,Croesyceiliog School,NP44 2YB,Secondary,Secondary,English,0,Torfaen,,0,Inactive,6632267
+10,Deri View Primary School,NP7 6AR,Primary,"Nursery, Infants & Juniors",English,0,Monmouthshire,,0,Inactive,
+11,Eastern High,CF3 1XZ,Secondary,Secondary,English,0,Cardiff,,0,Inactive,6642094
+12,Ebbw Fawr Learning Community,NP23 6GL,Middle,Middle,English,0,Blaenau Gwent,,0,Inactive,6642266
+13,Glan Usk Primary,NP19 7HF,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Active,6652178
+14,Goytre Fawr Primary,NP4 0AH,Primary,Infants & Juniors,English,0,Monmouthshire,,0,Inactive,6652273
+15,Gwenfo C/W Primary School,CF5 6AN,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,Church in Wales,0,Inactive,6653337
+16,Heolddu Comprehensive School,CF81 8XL,Secondary,Secondary,English,0,Caerphilly,,0,Inactive,6662049
+17,Herbert Thompson Primary,CF5 4XD,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Inactive,6662051
+18,High Street Primary School,CF62 8HT,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,,0,Inactive,6662058
+19,Idris Davies School,NP22 5XF,Middle,Middle,English,0,Caerphilly,,0,Inactive,6662079
+20,King Henry VIII School,NP7 6EP,Middle,Middle,English,0,Monmouthshire,,0,Inactive,6662117
+21,Kymin View Primary School,NP25 3JR,Primary,"Nursery, Infants & Juniors",English,0,Monmouthshire,,0,Inactive,6662146
+22,Lewis Girls' Comprehensive School,CF82 7WW,Secondary,Secondary,English,0,Caerphilly,,0,Active,6662154
+23,Llantwit Major School,CF61 1TQ,Secondary,Secondary,English,0,The Vale of Glamorgan,,0,Inactive,6672313
+24,Lyng Hall School,CV2 3JS,,,,0,,,0,Inactive,
+25,Maerdy Primary School,CF43 4TW,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Inactive,6672371
+26,Markham Primary,NP12 0QD,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Inactive,6682228
+27,Mary Immaculate High School,CF5 5QZ,Secondary,Secondary,English,0,Cardiff,Roman Catholic,0,Active,6682250
+28,Millbrook Primary,NP20 7DQ,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Inactive,6682384
+29,Nant Y Parc Primary School,CF83 4GY,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Active,6683321
+30,Newport High School,NP20 7YB,Secondary,Secondary,English,0,Newport,,0,Active,6687001
+31,Ogmore Vale Primary School,CF32 7AJ,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Inactive,6692037
+32,Pengeulan Primary,CF45 3UW,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Active,6692190
+33,Penrhys Community Primary,CF43 3PL,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Inactive,6692379
+34,Pen-Y-Bont Primary,CF31 1TD,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Inactive,6692173
+35,Plasnewydd Primary School,CF34 9UN,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Inactive,6694056
+36,Pontarddulais Comprehensive School,SA4 8PD,Secondary,Secondary,English,0,Swansea,,0,Inactive,6694063
+37,Pontrhondda Primary School,CF40 2SZ,Primary,Infants & Juniors,English,0,Rhondda Cynon Taf,,0,Inactive,6702014
+38,Red Rose School,CF14 3PR,,,,1,Cardiff,,0,Inactive,6702084
+39,Risca Community Comprehensive School,NP11 6GH,Secondary,Secondary,English,0,Caerphilly,,0,Active,6702216
+40,Roath Park Primary School,CF24 4BB,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Inactive,6702223
+41,Rogiet County Primary,NP26 3SD,Primary,Infants & Juniors,English,0,Monmouthshire,,0,Inactive,6702229
+42,St Alban's Rc Primary School,CF24 2TG,Primary,Infants & Juniors,English,0,Cardiff,Roman Catholic,0,Inactive,6704033
+43,St David's Catholic Primary School,CH7 1LH,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,Roman Catholic,0,Inactive,6712119
+44,St. Illtyd's Catholic High School,CF3 1XQ,Secondary,Secondary,English,0,Cardiff,Roman Catholic,0,Active,6722109
+45,St Joseph's Catholic Primary School (Neath),SA11 1UR,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,Roman Catholic,0,Dormant,6712202
+46,St Josephs Cathedral Primary School,SA1 2BE,Primary,"Nursery, Infants & Juniors",English,0,Swansea,Roman Catholic,0,Inactive,6712206
+47,John Frost School,NP10 8YD,,,,0,,,0,Inactive,
+48,Usk Primary School,NP15 1SE,Primary,Infants & Juniors,English,0,Monmouthshire,Church in Wales,0,Inactive,6742069
+49,Whitchurch High School,CF14 2XJ,Secondary,Secondary,English,0,Cardiff,,0,Active,6742143
+50,Lliswerry Primary School,NP19 4NG,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Inactive,6672324
+51,YGG Rhosafan,SA12 7NN,Primary,"Nursery, Infants & Juniors",Welsh,0,Neath Port Talbot,,0,Inactive,6742367
+52,Ysgol Cwm Brombil,SA13 2AN,Middle,Middle,English,0,Neath Port Talbot,,0,Inactive,6762316
+53,Pontybrenin Primary School,SA4 6HX,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Inactive,6702017
+54,Testla,USA,Secondary,Special,Transitional,0,DOGE,,0,Active,
+55,Ysgol Gyfun Gwent Is Coed,NP10 8BX,Secondary,Secondary,Welsh,0,Newport,,0,Inactive,6773309
+56,Pen-Y-Dre High School,CF47 9BY,Secondary,Secondary,English,0,Merthyr Tydfil,,0,Active,6692177
+57,Tremains Primary School,CF31 2NL,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Active,6732186
+58,Llanharan Primary School,CF72 9PW,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Inactive,6667002
+59,Coleg Gwent,NP11 7ZA,,,,0,,,0,Inactive,
+61,Overmonnow Primary School,NP25 5BA,Primary,"Nursery, Infants & Juniors",English,0,Monmouthshire,,0,Inactive,6692084
+62,St Cenydd School,CF83 2RP,Secondary,Secondary,English,0,Caerphilly,,0,Active,6704600
+63,St Mary's Catholic Primary (Cardiff),CF11 9EF,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,Roman Catholic,0,Inactive,
+64,St Patricks R.C. Primary,NP19 0HR,Primary,"Nursery, Infants & Juniors",English,0,Newport,Roman Catholic,0,Inactive,6713316
+65,St. Francis R. C. Primary Sch.,CF5 4JL,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,Roman Catholic,0,Inactive,6722090
+66,St Cuthbert's Rc Primary,CF10 4AB,Primary,Infants & Juniors,English,0,Cardiff,Roman Catholic,0,Inactive,6712101
+67,Ynyshir Community Primary,CF39 0HU,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Inactive,6742374
+68,Coed-Y-Brain Primary,CF83 3LD,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Inactive,6632038
+69,Rhydyfro Primary School,SA8 3BB,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Inactive,6702189
+70,St James Primary School,CF83 3GT,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Active,6712168
+71,Aberbargoed Primary School,CF81 9DD,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Inactive,6602131
+72,TACT Cymru,SE16 6TJ,,Not Applicable,Not Applicable,0,,,0,Active,
+74,Hogwarts Demo School,GB,,Secondary,,0,,,1,Active,
+75,Whitchurch High School: Ty Calon,CF14 2XJ,Secondary,Secondary,English,0,Cardiff,,0,Active,
+76,Y.G.G. Tirdeunaw,SA5 7HW,Primary,"Nursery, Infants & Juniors",Welsh,0,Swansea,,0,Inactive,6742276
+77,Caerleon Comprehensive School,NP18 1NF,Secondary,Secondary,English,0,Newport,,0,Inactive,6615501
+78,Merthyr Children's Services,CF48 1UZ,,,,0,,,0,Inactive,
+79,Cwm Taf YOS,CF37 1NY,,,,0,,,0,Inactive,
+80,Elective Home Education,SW,,,,0,,,0,Inactive,
+81,Gellifaelog Primary School,CF47 9TJ,Primary,"Nursery, Infants & Juniors",English,0,Merthyr Tydfil,,0,Active,6647021
+82,Merthyr College,CF48 1AR,,,,0,,,0,Active,
+83,Bedwas High School,CF83 8BJ,Secondary,Secondary,English,0,Caerphilly,,0,Active,6612017
+84,St Julian's School,NP19 7XU,Secondary,Secondary,English,0,Newport,,0,Inactive,6712218
+85,LNRS,CF11 0SN,Secondary,Secondary,English,0,Cardiff,,1,Active,
+86,Gwaunfarren Primary,CF47 9AF,Primary,"Nursery, Infants & Juniors",English,0,Merthyr Tydfil,,0,Active,6653326
+87,Dowlais Primary School,CF48 3HB,Primary,Infants & Juniors,English,0,Merthyr Tydfil,,0,Active,6642082
+89,Cwmclydach Community Primary School,CF40 2BQ,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Active,6637010
+90,Ynysboeth Community Primary,CF45 4LJ,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Active,6742371
+91,Penrhiwceibr Primary,CF45 3YD,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Active,6692374
+92,Abercynon Primary,CF45 4SU,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Active,6602136
+93,Caegarw Primary School,CF45 4BH,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Active,6614040
+94,Glenboi Community Primary School,CF45 3DW,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Active,6652208
+95,St Philip Evans Primary School,CF23 9NX,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,Roman Catholic,0,Active,6714066
+96,Miskin Primary,CF45 3BG,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Active,6682387
+97,Perthcelyn Community Primary School,CF45 3RJ,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Active,6693307
+98,Darrenlas Primary School,CF45 3LT,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Active,6642061
+99,Case Manager: Sarah Chamberlain,CF11 1BP,,,,0,,,0,Active,
+100,Cwm Ifor Primary School,CF83 2PG,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Active,6633316
+101,Abbey Primary School,SA10 7ND,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6602130
+102,Abercanaid Community,CF48 1SZ,Primary,"Nursery, Infants & Juniors",English,0,Merthyr Tydfil,,0,Dormant,6602132
+103,Abercarn Primary School,NP11 5LH,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6602133
+104,Abercerdin Primary School,CF39 8RS,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6602135
+105,Aberdare Community School,CF44 7RP,Secondary,Secondary,English,0,Rhondda Cynon Taf,,0,Dormant,6602138
+106,Aberdare Park Primary,CF44 8LU,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6602140
+107,Aberdare Town C In W Primary,CF44 7HF,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,Church in Wales,0,Dormant,6602141
+108,Abergwili Voluntary Controlled Primary School,SA31 2JD,Primary,Infants & Juniors,Welsh,0,Carmarthenshire,Church in Wales,0,Dormant,6602142
+109,Abermorddu Cp School,LL12 9DH,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6602145
+110,Abermule Primary School,SY15 6ND,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6602146
+111,Abernant County Primary,CF44 0SF,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6602152
+112,Abersychan Comprehensive,NP4 7DF,Secondary,Secondary,English,0,Torfaen,,0,Dormant,6602153
+113,Abertillery Learning Community,NP13 1HN,Middle,Middle,English,0,Blaenau Gwent,,0,Dormant,6602154
+114,ACT Schools,CF24 5ET,,,,0,Cardiff,,0,Dormant,6602155
+115,Acton Primary,LL12 8BT,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,,0,Dormant,6602156
+116,Afon Taf High School,CF48 4ED,Secondary,Secondary,English,0,Merthyr Tydfil,,0,Dormant,6602160
+117,Afon Y Felin Primary School,CF33 4PA,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6602161
+118,Alaw Primary School,CF40 2UU,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6602162
+119,Albany Primary School,CF24 3RR,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6602163
+120,Albert Primary School,CF64 1BX,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,,0,Dormant,6602164
+121,Alderman Davies CIW Primary School,SA11 3AA,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,Church in Wales,0,Dormant,6602165
+122,Alexandra C P School,LL12 7AZ,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,,0,Dormant,6602166
+123,All Saints C/W Primary,CF23 9LF,Primary,Infants & Juniors,English,0,Cardiff,Church in Wales,0,Dormant,6602168
+124,All Saints Cw Primary School,CF62 7FG,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,Church in Wales,0,Dormant,6602169
+125,All Saints R.C. Primary School,NP23 6QF,Primary,"Nursery, Infants & Juniors",English,0,Blaenau Gwent,Roman Catholic,0,Dormant,6602170
+126,All Saints Voluntary Aided Sch,LL12 8RW,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,Church in Wales,0,Dormant,6602173
+127,Allensbank Primary School,CF14 3QE,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6602174
+128,Alltwen Primary School,SA8 3AB,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6602175
+129,AlternativeTuition Ty Glyn PRU,NP4 6GE,,,,0,Torfaen,,0,Dormant,6602176
+130,Alun School,CH7 1EP,Secondary,Secondary,English,0,Flintshire,,0,Dormant,6602177
+131,Alway Primary School,NP19 9QP,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6602226
+132,Amberleigh Residential Therapeutic School,SY21 9AF,,,,0,Powys,,0,Dormant,6602227
+133,Ammanford Nursery,SA18 2NS,Nursery,Nursery,Not Applicable,0,Carmarthenshire,,0,Dormant,6602228
+134,Aran Hall School,LL40 2AR,,,,1,Gwynedd,,0,Dormant,6603036
+135,Archbishop McGrath Catholic High School,CF31 2DN,Secondary,Secondary,English,0,Bridgend,Roman Catholic,0,Dormant,6603037
+136,Archbishop Rowan Williams VA,NP26 5UL,Primary,Infants & Juniors,English,0,Monmouthshire,Church in Wales,0,Dormant,6603304
+137,Archdeacon Griffiths C.I.W. Primary School,LD3 0YB,Primary,"Nursery, Infants & Juniors",English,0,Powys,Church in Wales,0,Dormant,6604025
+138,Archdeacon John Lewis C In W,CF31 2JS,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,Church in Wales,0,Dormant,6604026
+139,Arddleen C.P. School,SY22 6RT,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6604027
+140,Argoed High School,CH7 6RY,Secondary,Secondary,English,0,Flintshire,,0,Dormant,6604028
+141,Ashfield School,CF43 3DA,,,,0,Rhondda Cynon Taf,,0,Dormant,6604029
+142,Atlantic College,CF61 1WF,,,,0,The Vale of Glamorgan,,0,Dormant,6605200
+143,Awel Y Mor Primary School,SA12 6TP,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6607011
+144,Baden Powell Primary School,CF24 2SJ,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6612000
+145,Baglan Primary School,SA12 8TF,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6612004
+146,Bancyfelin C.P. School,SA33 5ND,Primary,"Nursery, Infants & Juniors",Welsh,0,Carmarthenshire,,0,Dormant,6612006
+147,Barker's Lane Cp,LL13 9UN,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,,0,Dormant,6612008
+148,Barry Island Primary School,CF62 5UZ,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,,0,Dormant,6612010
+149,Beaufort Hill Primary,NP23 5QD,Primary,"Nursery, Infants & Juniors",English,0,Blaenau Gwent,,0,Dormant,6612013
+150,Bedlinog Community Primary School,CF46 6RG,Primary,"Nursery, Infants & Juniors",English,0,Merthyr Tydfil,,0,Dormant,6612015
+151,Bedwas Infants,CF83 8EE,Primary,Nursery & Infants,English,0,Caerphilly,,0,Dormant,6612026
+152,Bedwas Junior,CF83 8EB,Primary,Juniors,English,0,Caerphilly,,0,Dormant,6612028
+153,Berriew C.P. School,SY21 8BA,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6612033
+154,Bettws Lifehouse,SY16 3DS,,,,1,Powys,,0,Dormant,6612036
+155,Betws C.P. School,SA18 2HE,Primary,"Nursery, Infants & Juniors",Transitional,0,Carmarthenshire,,0,Dormant,6612039
+156,Betws Primary School,CF32 8TB,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6612042
+157,Bigyn C.P. School,SA15 1DH,Primary,"Nursery, Infants & Juniors",English,0,Carmarthenshire,,0,Dormant,6612046
+158,Birchgrove,SA7 9NB,Secondary,Secondary,English,0,Swansea,,0,Dormant,6612048
+159,Birchgrove Primary,SA7 9LH,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6612049
+160,Birchgrove Primary School,CF14 1RR,Primary,Infants & Juniors,English,0,Cardiff,,0,Dormant,6612060
+161,Birribi Education,SA62 5HT,,,,0,Pembrokeshire,,0,Dormant,6612066
+162,Bishop Childs C/W Primary,CF3 0AY,Primary,Infants & Juniors,English,0,Cardiff,Church in Wales,0,Dormant,6612069
+163,Bishop Gore School,SA2 9AP,Secondary,Secondary,English,0,Swansea,,0,Dormant,6612070
+164,Bishop Of Llandaff Church In Wales High School,CF5 2NR,Secondary,Secondary,English,0,Cardiff,Church in Wales,0,Dormant,6612075
+165,Bishop Vaughan School,SA6 7QG,Secondary,Secondary,English,0,Swansea,Roman Catholic,0,Dormant,6612078
+166,Bishopston Comprehensive,SA3 3JP,Secondary,Secondary,English,0,Swansea,,0,Dormant,6612081
+167,Bishopston Primary School,SA3 3EN,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6612085
+168,Black Lane C P School,LL11 6BT,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,,0,Dormant,6612089
+169,Blackwood Comprehensive School,NP12 1ER,Secondary,Secondary,English,0,Caerphilly,,0,Dormant,6612093
+170,Blackwood Primary,NP12 1WA,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6612097
+171,Blaen-y-Cwm Primary School,NP23 4BR,Primary,"Nursery, Infants & Juniors",English,0,Blaenau Gwent,,0,Dormant,6612098
+172,Blaenavon Heritage Vc Primary School,NP4 9AW,Primary,"Nursery, Infants & Juniors",English,0,Torfaen,Church in Wales,0,Dormant,6612099
+173,Blaenbaglan Primary School,SA12 8YF,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6612103
+174,Blaendulais Primary School,SA10 9AA,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6612104
+175,Blaengarw Primary,CF32 8BA,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6612108
+176,Blaengwawr Primary,CF44 6YP,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6612110
+177,Blaengwrach Primary School,SA11 5PP,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6612111
+178,Blaenhonddan Primary School,SA10 7PE,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6612112
+179,Blaenymaes Primary School,SA5 5LW,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6612113
+180,Blenheim Road Community Primary School,NP44 4SZ,Primary,"Nursery, Infants & Juniors",English,0,Torfaen,,0,Dormant,6612116
+181,Blessed Carlo Acutis Catholic School,CF47 9AN,Middle,Middle,English,0,Merthyr Tydfil,Roman Catholic,0,Dormant,6612119
+182,Bodnant Community Primary School,LL19 9NW,Primary,"Nursery, Infants & Juniors",English,0,Denbighshire,,0,Dormant,6612122
+183,Bodringallt Primary School,CF41 7QE,Primary,"Nursery, Infants & Juniors",English with significant Welsh,0,Rhondda Cynon Taf,,0,Dormant,6612123
+184,Borderbrook School,SY14 7LJ,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,Church in Wales,0,Dormant,6612125
+185,Borras Park Community Primary School,LL12 7TH,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,,0,Dormant,6612126
+186,Brackla Primary School,CF31 2EZ,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6612127
+187,Brecon High School,LD3 9SR,Secondary,Secondary,English with significant Welsh,0,Powys,,0,Dormant,6612181
+188,Bridge Achievement Centre,NP19 0RB,,,,0,Newport,,0,Dormant,6612185
+189,Broad Haven Cp School,SA62 3JT,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,,0,Dormant,6612189
+190,Bronington Church In Wales V.A,SY13 3HN,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,Church in Wales,0,Dormant,6612190
+191,Broughton Primary School,CH4 0QQ,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6612192
+192,Brymbo Aided (St. Mary's),LL11 5DA,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,Church in Wales,0,Dormant,6612194
+193,Bryn Awel Primary School,NP22 5JJ,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6612198
+194,Bryn Bach Primary School,NP22 3RX,Primary,"Nursery, Infants & Juniors",English,0,Blaenau Gwent,,0,Dormant,6612199
+195,Bryn C.P. School,SA14 9TT,Primary,"Nursery, Infants & Juniors",English,0,Carmarthenshire,,0,Dormant,6612205
+196,Bryn Celyn Primary School,CF23 7EH,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6612207
+197,Bryn Deri Primary,CF15 8RD,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6612208
+198,Bryn Garth Cp,CH8 9JA,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6612210
+199,Bryn Hafod Primary School,CF3 4HF,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6612211
+200,Bryn Pennant Cp,CH8 9NU,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6612212
+201,Bryn Primary,NP12 2PL,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6612213
+202,Bryn Tirion Hall School,LL12 9HA,,,,1,Flintshire,,0,Dormant,6612214
+203,Bryn Y Deryn School PRU (Mynachdy Centre),CF14 3HS,,,,0,Cardiff,,0,Dormant,6612219
+204,Brynaman Primary School,SA18 1AH,Primary,"Nursery, Infants & Juniors",Welsh,0,Carmarthenshire,,0,Dormant,6612220
+205,Bryncethin Primary,CF32 9TH,Primary,Infants & Juniors,English,0,Bridgend,,0,Dormant,6612227
+206,Bryncoch CIW Primary School,SA10 7UG,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,Church in Wales,0,Dormant,6612228
+207,Brynford Cp,CH8 8AD,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6612229
+208,Bryngwyn School,SA14 8RP,Secondary,Secondary,English,0,Carmarthenshire,,0,Dormant,6613004
+209,Brynhafren C.P. School,SY5 9BJ,Primary,Infants & Juniors,English,0,Powys,,0,Dormant,6613005
+210,Brynhyfryd Primary School,SA5 9LN,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6613009
+211,Brynmenyn Primary,CF32 9LA,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6613013
+212,Brynmill School,SA2 0BU,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6613018
+213,Brynmorgan Villa,SA9 2XG,,,,0,Neath Port Talbot,,0,Dormant,6613023
+214,Brynnau Primary,CF72 9QJ,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6613029
+215,Brynteg C P School,LL11 6NB,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,,0,Dormant,6613030
+216,Brynteg School,CF31 3ER,Secondary,Secondary,English,0,Bridgend,,0,Dormant,6613300
+217,Bryntirion Comprehensive.,CF31 4QR,Secondary,Secondary,English,0,Bridgend,,0,Dormant,6613301
+218,Bryntirion Infants,CF31 4DD,Primary,Nursery & Infants,English,0,Bridgend,,0,Dormant,6614002
+219,Builth Wells C.P. School,LD2 3GA,Primary,"Nursery, Infants & Juniors",Dual Stream,0,Powys,,0,Dormant,6614003
+220,Burlais Primary School,SA5 8BN,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6614004
+221,Burry Port Community Primary School,SA16 0AU,Primary,"Nursery, Infants & Juniors",English,0,Carmarthenshire,,0,Dormant,6614007
+222,Buttington Trewern C.P. School,SY21 8TB,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6614009
+223,Bwlchgwyn School,LL11 5UA,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,,0,Dormant,6614031
+224,Caban Aur,LL76 8NX,,,,0,Isle of Anglesey,,0,Dormant,6614032
+225,Cadle Primary School,SA5 5DU,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6614034
+226,Cadoxton Primary School,CF63 2JS,Primary,Infants & Juniors,English,0,The Vale of Glamorgan,,0,Dormant,6614036
+227,Cae'r Felin Community School,SA39 9AA,Primary,"Nursery, Infants & Juniors",Welsh,0,Carmarthenshire,,0,Dormant,6614037
+228,Caedraw Primary,CF47 8HA,Primary,"Nursery, Infants & Juniors",English,0,Merthyr Tydfil,,0,Dormant,6614039
+229,Caerau Primary School,CF34 0PA,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6615500
+230,Caerleon Lodge Hill Primary,NP18 3BY,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6617002
+231,Caersws C.P. School,SY17 5HG,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6617010
+232,Caldicot School,NP26 5XA,Secondary,Secondary,English,0,Monmouthshire,,0,Dormant,6622012
+233,Canolfan Addysg Nant-y-Bryniau Education Centre,LL22 8DP,,,,0,Conwy,,0,Dormant,6622023
+234,Canolfan Addysg Y Bont,LL77 7PG,Special,Special,Not Applicable,0,Isle of Anglesey,,0,Dormant,6622038
+235,"Canolfan Bro Tywi, Behaviour Support Service",SA31 3NQ,,,,0,Carmarthenshire,,0,Dormant,6622043
+236,Cantonian High School,CF5 3JR,Secondary,Secondary,English,0,Cardiff,,0,Dormant,6622044
+237,Cantref Primary,NP7 7DG,Primary,Infants & Juniors,English,0,Monmouthshire,,0,Dormant,6622053
+238,Capcoch Primary School,CF44 6AD,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6622061
+239,Caradog Primary School,CF44 7PB,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6622063
+240,Cardiff Academy,CF24 3AB,,,,0,Cardiff,,0,Dormant,6622086
+241,Cardiff Montessori School And Nursery,CF5 2LN,,,,0,Cardiff,,0,Dormant,6622104
+242,Cardiff Muslim Primary School,CF24 4JL,,,,0,Cardiff,,0,Dormant,6622106
+243,Cardiff Sixth Form College,CF24 0AA,,,,0,Cardiff,,0,Dormant,6622108
+244,Cardiff Steiner School,CF14 2FL,,,,0,Cardiff,,0,Dormant,6622110
+245,Cardinal Newman R.C.,CF37 5DP,Secondary,Secondary,English,0,Rhondda Cynon Taf,Roman Catholic,0,Dormant,6622112
+246,Carla House,LL11 3UT,,,,1,Wrexham,,0,Dormant,6622114
+247,"Carmarthenshire Secondary Teaching and Learning Centre, Burry Port & Canolfan Y Gors",SA16 0BE,,,,0,Carmarthenshire,,0,Dormant,6622115
+248,"Carmarthenshire Secondary Teaching and Learning Centre, Carmarthenshire",SA31 3NQ,,,,0,Carmarthenshire,,0,Dormant,6622118
+249,Carreghofa C.P. School,SY22 6PA,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6622121
+250,Carway C.P. School,SA17 4HE,Primary,"Nursery, Infants & Juniors",Welsh,0,Carmarthenshire,,0,Dormant,6622123
+251,Casllwchwr Primary School,SA4 6TU,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6622132
+252,Castell Alun High School,LL12 9PY,Secondary,Secondary,English,0,Flintshire,,0,Dormant,6622148
+253,Castle School,SA67 8HB,,,,0,Pembrokeshire,,0,Dormant,6622222
+254,Catch22 Include Wales,NP19 0HS,,,,0,Newport,,0,Dormant,6622225
+255,Cathays High School,CF14 3XG,Secondary,Secondary,English,0,Cardiff,,0,Dormant,6622264
+256,Catwg Primary School,SA10 8BL,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6622267
+257,Cefn Cribwr Primary School,CF32 0AW,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6622269
+258,Cefn Fforest Primary,NP12 3JX,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6622270
+259,Cefn Glas Infants,CF31 4PL,Primary,Nursery & Infants,English,0,Bridgend,,0,Dormant,6622271
+260,Cefn Hengoed,SA1 7HX,Secondary,Secondary,English,0,Swansea,,0,Dormant,6622272
+261,Cefn Mawr C P School,LL14 3PY,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,,0,Dormant,6622273
+262,Cefn Primary School,CF37 3BD,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6622274
+263,Cefn Saeson Comprehensive School,SA11 3TA,Secondary,Secondary,English,0,Neath Port Talbot,,0,Dormant,6622275
+264,Cefneithin C.P.,SA14 7DE,Primary,"Nursery, Infants & Juniors",Welsh,0,Carmarthenshire,,0,Dormant,6623020
+265,Central Primary School,SA13 1SF,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6623021
+266,Ceredigion Pupil Referral Service,SA46 0AX,,,,0,Ceredigion,,0,Dormant,6623024
+267,Charles Williams Church in Wales Primary School,NP18 1AZ,Primary,"Nursery, Infants & Juniors",English,0,Newport,Church in Wales,0,Dormant,6623032
+268,Chepstow Comprehensive School,NP16 5LR,Secondary,Secondary,English,0,Monmouthshire,,0,Dormant,6623038
+269,Christ Church Primary School,LL18 2DS,Primary,"Nursery, Infants & Juniors",English,0,Denbighshire,,0,Dormant,6623039
+270,Christ College,LD3 8AF,,,,0,Powys,,0,Dormant,6623040
+271,Christ The King Primary School,CF14 5AS,Primary,Infants & Juniors,English,0,Cardiff,Roman Catholic,0,Dormant,6623043
+272,Christ The Word Catholic School,LL18 2EU,Middle,Middle,English,0,Denbighshire,Roman Catholic,0,Dormant,6623059
+273,Christchurch Church In Wales,SA1 3UA,Primary,"Nursery, Infants & Juniors",English,0,Swansea,Church in Wales,0,Dormant,6623062
+274,Churchstoke C.P. School,SY15 6AA,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6623302
+275,Cila Primary School,SA2 7DR,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6623303
+276,Cilffriw Primary School,SA10 8LF,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6623307
+277,Cilfynydd Primary,CF37 4EN,Primary,"Nursery, Infants & Juniors",English with significant Welsh,0,Rhondda Cynon Taf,,0,Dormant,6623333
+278,Cilgerran Church In Wales VC School,SA43 2SB,Primary,"Nursery, Infants & Juniors",Welsh,0,Pembrokeshire,Church in Wales,0,Dormant,6623340
+279,Clase Primary School,SA6 7JX,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6624022
+280,Cleddau Reach Vc School,SA62 4HJ,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,Church in Wales,0,Dormant,6624023
+281,Clwyd Primary School,SA5 7AZ,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6624035
+282,Clydach Primary School,SA6 5EU,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6624038
+283,Clyro C.I.W. School,HR3 5LE,Primary,"Nursery, Infants & Juniors",English,0,Powys,Church in Wales,0,Dormant,6625201
+284,Clytha Primary School,NP20 4JT,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6625400
+285,Coastlands Cp School,SA62 3SZ,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,,0,Dormant,6625402
+286,Coed Eva Primary School,NP44 4TG,Primary,"Nursery, Infants & Juniors",English,0,Torfaen,,0,Dormant,6625403
+287,Coed Glas C P School,CF14 5DW,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6627007
+288,Coed Hirwaun Primary School,SA13 2TS,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6632011
+289,Coed Y Garn Primary School,NP13 3AH,Primary,"Nursery, Infants & Juniors",English,0,Blaenau Gwent,,0,Dormant,6632037
+290,Coedcae School,SA15 1LJ,Secondary,Secondary,English,0,Carmarthenshire,,0,Dormant,6632039
+291,Coedffranc Primary School,SA10 6LP,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6632057
+292,Coedpenmaen County Primary,CF37 4LE,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6632059
+293,Coedylan Primary School,CF37 2DB,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6632060
+294,Coety Primary School,CF35 6DH,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6632066
+295,Cogan Primary School,CF64 2JS,Primary,Infants & Juniors,English,0,The Vale of Glamorgan,,0,Dormant,6632067
+296,Colcot Primary School,CF62 9XH,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,,0,Dormant,6632070
+297,Coleg Cymunedol Y Dderwen,CF32 9EL,Secondary,Secondary,English,0,Bridgend,,0,Dormant,6632072
+298,Coleg Llanymddyfri,SA20 0EE,,,,0,Carmarthenshire,,0,Dormant,6632124
+299,"Connah's Quay High School,",CH5 4BH,Secondary,Secondary,English,0,Flintshire,,0,Dormant,6632125
+300,Conwy Education Centre,LL29 9HM,,,,0,Conwy,,0,Dormant,6632127
+301,Corneli Primary,CF33 4LW,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6632134
+302,Cornist Park Cp,CH6 5ET,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6632135
+303,Corpus Christi Catholic High School,CF23 6XL,Secondary,Secondary,English,0,Cardiff,Roman Catholic,0,Dormant,6632136
+304,Coryton Primary,CF14 7DS,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6632164
+305,Cosheston Vc School,SA72 4UN,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,Church in Wales,0,Dormant,6632168
+306,Cowbridge School,CF71 7EN,Middle,Middle,English,0,The Vale of Glamorgan,,0,Dormant,6632214
+307,Coychurch Llangrallo Primary,CF35 5HN,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6632215
+308,Cradoc C.P. School,LD3 9LR,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6632216
+309,Craig Y Parc School,CF15 9NB,,,,1,Cardiff,,0,Dormant,6632219
+310,Craig Yr Hesg Primary School,CF37 3BP,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6632227
+311,Craigfelen Primary School,SA6 5DP,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6632234
+312,Creigiau Primary School,CF15 9NN,Primary,"Nursery, Infants & Juniors",Dual Stream,0,Cardiff,,0,Dormant,6632255
+313,Creunant Primary School,SA10 8NS,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6632256
+314,Crickhowell C.P. School,NP8 1DY,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6632261
+315,Crickhowell High School,NP8 1AW,Secondary,Secondary,English,0,Powys,,0,Dormant,6632262
+316,Crindau Primary School,NP20 5ND,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6632263
+317,Croeserw Primary School,SA13 3PL,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6632264
+318,Croesty Primary School,CF35 5LY,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6632265
+319,Croesyceiliog Primary School,NP44 2LL,Primary,"Nursery, Infants & Juniors",English,0,Torfaen,,0,Dormant,6632266
+320,Cross Ash County Primary School,NP7 8PL,Primary,Infants & Juniors,English,0,Monmouthshire,,0,Dormant,6632268
+321,Cross Hands C.P. School,SA14 6SU,Primary,"Nursery, Infants & Juniors",Welsh,0,Carmarthenshire,,0,Dormant,6633020
+322,Crossgates C.P. School,LD1 6RE,Primary,"Nursery, Infants & Juniors",English with significant Welsh,0,Powys,,0,Dormant,6633024
+323,Crownbridge Special School,NP44 2BJ,Special,Special,Not Applicable,0,Torfaen,,0,Dormant,6633044
+324,Crumlin High Level Primary,NP11 4PX,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6633045
+325,Crwys Primary School,SA4 3PU,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6633050
+326,Crymlyn Primary School,SA10 6JJ,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6633057
+327,Crynallt Primary School,SA11 3AZ,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6633061
+328,Cwm Glas Infants School,CF83 3PD,Primary,Nursery & Infants,English,0,Caerphilly,,0,Dormant,6633062
+329,Cwm Primary School,NP23 7RD,Primary,"Nursery, Infants & Juniors",English,0,Blaenau Gwent,,0,Dormant,6634003
+330,Cwmaber Infants School,CF83 4FF,Primary,Nursery & Infants,English,0,Caerphilly,,0,Dormant,6634014
+331,Cwmaber Junior School,CF83 4BH,Primary,Juniors,English,0,Caerphilly,,0,Dormant,6634020
+332,Cwmafan Primary School,SA12 9BB,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6634026
+333,Cwmaman Primary,CF44 6LA,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6634027
+334,Cwmbach Church In Wales,CF44 0AT,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,Church in Wales,0,Dormant,6634031
+335,Cwmbach Community Primary,CF44 0HS,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6635901
+336,Cwmbran High School,NP44 4YZ,Secondary,Secondary,English,0,Torfaen,,0,Dormant,6635902
+337,Cwmcarn Primary School,NP11 7LZ,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6637000
+338,Cwmdar County Primary School,CF44 8UA,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6642002
+339,Cwmfelin Primary School,CF34 9LD,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6642003
+340,Cwmfelinfach Primary,NP11 7HL,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6642004
+341,Cwmffrwdoer Primary,NP4 6QZ,Primary,"Nursery, Infants & Juniors",English,0,Torfaen,,0,Dormant,6642012
+342,Cwmglas Primary School,SA1 7EN,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6642013
+343,Cwmlai Primary,CF39 8AS,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6642015
+344,Cwmnedd Primary School,SA11 5AA,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6642018
+345,Cwmrhydyceirw Primary School,SA6 6LL,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6642021
+346,Cwmtawe Community School,SA8 4EG,Secondary,Secondary,English,0,Neath Port Talbot,,0,Dormant,6642024
+347,Cwrt Henri Primary School,SA32 8RX,Primary,"Nursery, Infants & Juniors",Welsh,0,Carmarthenshire,,0,Dormant,6642028
+348,Cwrt Rawlin Primary School,CF83 1SN,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6642032
+349,Cyfarthfa High School,CF47 0LS,Secondary,Secondary,English,0,Merthyr Tydfil,,0,Dormant,6642040
+350,Cyfarthfa Park Primary School,CF47 8RE,Primary,"Nursery, Infants & Juniors",English,0,Merthyr Tydfil,,0,Dormant,6642041
+351,Cymer Afan Primary School,SA13 3EE,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6642043
+352,Cymmer Primary School,CF39 9HA,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6642044
+353,Cynffig Comprehensive,CF33 6NP,Secondary,Secondary,English,0,Bridgend,,0,Dormant,6642046
+354,Cynwyl Elfed School,SA33 6TR,Primary,Infants & Juniors,Welsh,0,Carmarthenshire,,0,Dormant,6642049
+355,Dafen Primary School,SA14 8LL,Primary,"Nursery, Infants & Juniors",English,0,Carmarthenshire,,0,Dormant,6642050
+356,Danescourt Primary,CF5 2SN,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6642051
+357,Danygraig Primary School,SA1 8LE,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6642052
+358,Darland High School,LL12 0DL,Secondary,Secondary,English,0,Wrexham,,0,Dormant,6642053
+359,Darran Park Primary,CF43 4LE,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6642056
+360,Deighton Primary School,NP22 3ES,Primary,"Nursery, Infants & Juniors",English,0,Blaenau Gwent,,0,Dormant,6642062
+361,Denbigh High School,LL16 3EX,Secondary,Secondary,English,0,Denbighshire,,0,Dormant,6642063
+362,Deri Primary School,CF81 9HZ,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6642064
+363,Derwen Foundation School,CH4 9AJ,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6642065
+364,Derwendeg Primary School,CF82 7HP,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6642068
+365,Dewstow,NP26 4EE,Primary,"Nursery, Infants & Juniors",English,0,Monmouthshire,,0,Dormant,6642077
+366,Dinas Powys Primary School,CF64 4JU,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,,0,Dormant,6642078
+367,Dolau Primary,CF72 9RP,Primary,"Nursery, Infants & Juniors",Dual Stream,0,Rhondda Cynon Taf,,0,Dormant,6642081
+368,Drury Primary School,CH7 3EG,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6642084
+369,Dunvant Primary School,SA2 7SN,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6642085
+370,Durand Primary School,NP26 5DF,Primary,"Nursery, Infants & Juniors",English,0,Monmouthshire,,0,Dormant,6642086
+371,Dwr Y Felin Comprehensive School,SA10 7RE,Secondary,Secondary,English,0,Neath Port Talbot,,0,Dormant,6642089
+372,Dyffryn Cledlyn VC School Church in Wales,SA40 9SX,Primary,"Nursery, Infants & Juniors",Welsh,0,Ceredigion,Church in Wales,0,Dormant,6642091
+373,Dyffryn Taf,SA34 0BD,Secondary,Secondary,English,0,Carmarthenshire,,0,Dormant,6642092
+374,Dylan Thomas Community School,SA2 0FR,Secondary,Secondary,English,0,Swansea,,0,Dormant,6642093
+375,Eastern Primary School,SA13 1TT,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6642237
+376,Eastward House,CF24 3AB,,,,0,Cardiff,,0,Dormant,6642257
+377,Edwardsville Primary School,CF46 5NE,Primary,Infants & Juniors,English,0,Merthyr Tydfil,,0,Dormant,6642267
+378,Eirias High School,LL29 7SP,Secondary,Secondary,English,0,Conwy,,0,Dormant,6642268
+379,Elfed High School,CH7 3HQ,Secondary,Secondary,English,0,Flintshire,,0,Dormant,6642269
+380,Ely And Caerau Children's Centre,CF5 4SX,Nursery,Nursery,Not Applicable,0,Cardiff,,0,Dormant,6642270
+381,Ely Presbyterian Church School,CF5 4FR,,,,0,Cardiff,,0,Dormant,6642271
+382,Evenlode Primary School,CF64 3PD,Primary,Infants & Juniors,English,0,The Vale of Glamorgan,,0,Dormant,6642272
+383,Eveswell Primary School,NP19 8GX,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6643002
+384,Ewloe Green,CH5 3GU,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6643303
+385,Eyton Primary School,LL13 0YD,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,Church in Wales,0,Dormant,6643306
+386,Fairfield Primary School,CF64 2RT,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,,0,Dormant,6643307
+387,Fairholme Preparatory School,LL17 0DH,,,,0,Denbighshire,,0,Dormant,6643308
+388,Fairwater Primary School,CF5 3ED,Primary,Infants & Juniors,English,0,Cardiff,,0,Dormant,6643311
+389,Fenton Community Primary School,SA61 1BZ,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,,0,Dormant,6643312
+390,Ferndale Community School,CF43 4AR,Secondary,Secondary,English,0,Rhondda Cynon Taf,,0,Dormant,6643316
+391,Ferryside V.C.P. School,SA17 5TB,Primary,Infants & Juniors,Welsh,0,Carmarthenshire,Church in Wales,0,Dormant,6643320
+392,Ffaldau,CF32 8HW,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6643330
+393,Ffynnon Taf Primary School,CF15 7PR,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6643331
+394,Ffynone House School,SA1 6DR,,,,0,Swansea,,0,Dormant,6643332
+395,Fitzalan High School,CF11 8XB,Secondary,Secondary,English,0,Cardiff,,0,Dormant,6643333
+396,Fleur-De-Lys Primary,NP12 3UX,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6643334
+397,Flint High School,CH6 5LL,Secondary,Secondary,English,0,Flintshire,,0,Dormant,6644000
+398,Fochriw Primary,CF81 9LL,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6644006
+399,Forden C.I.W. School,SY21 8NE,Primary,"Nursery, Infants & Juniors",English,0,Powys,Church in Wales,0,Dormant,6644011
+400,Franksbridge C.P. School,LD1 5SA,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6644012
+401,Froncysyllte,LL20 7SU,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,,0,Dormant,6644013
+402,Frongoch Juniors,LL16 3DP,Primary,Juniors,English,0,Denbighshire,,0,Dormant,6644017
+403,Gabalfa Primary,CF14 2QQ,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6644018
+404,Gaer Primary School,NP20 3GY,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6644021
+405,Garnteg Primary,NP4 7SJ,Primary,"Nursery, Infants & Juniors",English,0,Torfaen,,0,Dormant,6644022
+406,Garth Cp,LL20 7UY,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,,0,Dormant,6644042
+407,Garth Primary School,CF34 0ND,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6644600
+408,Gelli Aur/Golden Grove,SA71 4DP,Primary,"Nursery, Infants & Juniors",Dual Stream,0,Pembrokeshire,,0,Dormant,6645200
+409,Gelli Primary School,CF41 7PX,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6647020
+410,Gelliswick Church in Wales Voluntary Controlled Primary School,SA73 3RD,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,Church in Wales,0,Dormant,6651007
+411,Gendros Primary School,SA5 8DB,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6652076
+412,Genus Education,CF35 6EB,,,,0,Bridgend,,0,Dormant,6652137
+413,George Street Primary School,NP4 6BX,Primary,"Nursery, Infants & Juniors",English,0,Torfaen,,0,Dormant,6652138
+414,Georgetown Junior And Infants,NP22 4LJ,Primary,"Nursery, Infants & Juniors",English,0,Blaenau Gwent,,0,Dormant,6652139
+415,Gilfach Fargoed Primary,CF81 8LB,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6652140
+416,Gilwern Primary School,NP7 0AY,Primary,Infants & Juniors,English,0,Monmouthshire,,0,Dormant,6652149
+417,Gladestry C.I.W. School,HR5 3NR,Primary,"Nursery, Infants & Juniors",English,0,Powys,Church in Wales,0,Dormant,6652151
+418,Gladstone Primary School,CF62 8NA,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,,0,Dormant,6652160
+419,Gladstone Primary School,CF14 3JL,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6652162
+420,Glais Primary School,SA7 9EY,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6652173
+421,Glan Llyn Primary School,NP19 4EB,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6652176
+422,Glan Yr Afon Primary School,CF3 5NJ,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6652179
+423,Glan-y-Mor School,SA16 0AL,Secondary,Secondary,English,0,Carmarthenshire,,0,Dormant,6652187
+424,Glanhowy Primary School,NP22 4RW,Primary,"Nursery, Infants & Juniors",English,0,Blaenau Gwent,,0,Dormant,6652191
+425,Glanynant Learning Centre (PRU),NP12 3XP,,,,0,Caerphilly,,0,Dormant,6652200
+426,Glasllwch Primary School,NP20 3RH,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6652204
+427,Glyn-Gaer Primary School,CF82 8FF,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6652209
+428,Glyncoed Primary,NP23 5UL,Primary,"Nursery, Infants & Juniors",English,0,Blaenau Gwent,,0,Dormant,6652224
+429,Glyncoed Primary,CF23 7DW,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6652232
+430,Glyncollen Primary School,SA6 6QF,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6652235
+431,Glyncorrwg Primary School,SA13 3BB,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6652238
+432,Gnoll Primary School,SA11 1AQ,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6652259
+433,Godre'rgraig Primary School,SA9 2NY,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6652263
+434,Goetre Primary School,CF47 9PB,Primary,"Nursery, Infants & Juniors",English,0,Merthyr Tydfil,,0,Dormant,6652266
+435,Golftyn Cp School,CH5 4XA,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6652267
+436,Gors Community School,SA1 6SF,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6652268
+437,Gorseinon Primary School,SA4 4BN,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6652269
+438,Gorwelion Newydd,LL14 2PF,,,,0,Wrexham,,0,Dormant,6652270
+439,Gowerton Comprehensive School,SA4 3DL,Secondary,Secondary,English,0,Swansea,,0,Dormant,6652271
+440,Gowerton Primary School,SA4 3GE,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6652272
+441,Grace House,SY5 0JL,,,,0,Powys,,0,Dormant,6652274
+442,Graig-Y-Rhacca Primary And Nursery Community,CF83 8WW,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6652275
+443,Grange Primary School,SA3 5TS,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6652276
+444,Grangetown Nursery School,CF11 7DT,Nursery,Nursery,Not Applicable,0,Cardiff,,0,Dormant,6652277
+445,Grangetown Primary School,CF11 7XS,Primary,Infants & Juniors,English,0,Cardiff,,0,Dormant,6652278
+446,Grango,LL14 1EL,Secondary,Secondary,English,0,Wrexham,,0,Dormant,6652279
+447,Greenfield School,CF48 4BJ,Special,Special,Not Applicable,1,Merthyr Tydfil,,0,Dormant,6652280
+448,Greenfields School,NP20 4FN,,,,0,Newport,,0,Dormant,6652281
+449,Greenhill Primary,CF82 8EU,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6652282
+450,Greenhill Special School,CF14 6UJ,Special,Special,Not Applicable,0,Cardiff,,0,Dormant,6653028
+451,Greenmeadow Primary,NP44 5YY,Primary,Infants & Juniors,English,0,Torfaen,,0,Dormant,6653036
+452,Greenway Primary School,CF3 3JG,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6653042
+453,Griffithstown Primary School,NP4 5DN,Primary,"Nursery, Infants & Juniors",English,0,Torfaen,,0,Dormant,6653054
+454,Gronant Primary School,LL19 9YP,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6653055
+455,Guilsfield C.P. School,SY21 9ND,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6653301
+456,Gwauncelyn Primary School,CF38 1EU,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6653305
+457,Gwaunmeisgyn Primary School,CF38 2SE,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6653334
+458,Gwenfro Community Primary,LL13 8UW,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,,0,Dormant,6653338
+459,Gwenllian Education Centre,SA17 4UL,,,,1,Carmarthenshire,,0,Dormant,6653341
+460,Gwernyfed High School,LD3 0SG,Secondary,Secondary,English,0,Powys,,0,Dormant,6653342
+461,Gwernymynydd Cp School,CH7 4DT,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6653343
+462,Gwersyllt Community Primary School,LL11 4NT,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,,0,Dormant,6653346
+463,Gwyrosydd Primary School,SA5 7DN,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6653347
+464,Gyfun Aberaeron Comprehensive,SA46 0DT,Secondary,Secondary,Bilingual,0,Ceredigion,,0,Dormant,6654029
+465,Hafod Primary School,SA1 2LT,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6654032
+466,Hafod Primary School,CF37 2NL,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6654033
+467,Hafod Y Wern Community Primary School,LL13 9HD,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,,0,Dormant,6654034
+468,Halfway C.P. School,SA14 8SA,Primary,"Nursery, Infants & Juniors",English,0,Carmarthenshire,,0,Dormant,6654044
+469,Haverfordwest High VC School,SA61 1EQ,Secondary,Secondary,English,0,Pembrokeshire,,0,Dormant,6654048
+470,Hawarden High School,CH5 3DN,Secondary,Secondary,English,0,Flintshire,,0,Dormant,6654049
+471,Hawarden Village Va,CH5 3PY,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,Church in Wales,0,Dormant,6654603
+472,Hawthorn High School,CF37 5AL,Secondary,Secondary,English,0,Rhondda Cynon Taf,,0,Dormant,6655401
+473,Hawthorn Primary,CF14 2FL,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6657005
+474,Hawthorn Primary School,CF37 5AL,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6662002
+475,Hay-on-Wye C.P. School,HR3 5BT,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6662003
+476,Headlands School,CF64 1YY,,,,1,The Vale of Glamorgan,,0,Dormant,6662005
+477,Hendre Infants School,CF83 2RP,Primary,Nursery & Infants,English,0,Caerphilly,,0,Dormant,6662008
+478,Hendre Junior School,CF83 2RP,Primary,Juniors,English,0,Caerphilly,,0,Dormant,6662009
+479,Hendredenny Park Primary,CF83 2BL,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6662010
+480,Hendrefoilan Primary,SA2 7LF,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6662018
+481,Hendreforgan Primary School,CF39 8UH,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6662019
+482,Hendy C.P. School,SA4 0XD,Primary,"Nursery, Infants & Juniors",Dual Stream,0,Carmarthenshire,,0,Dormant,6662020
+483,Hengoed Primary,CF82 7JU,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6662033
+484,Henllys Church In Wales,NP44 6JA,Primary,Infants & Juniors,English,0,Torfaen,Church in Wales,0,Dormant,6662040
+485,Henry Tudor School,SA71 4RL,Secondary,Secondary,English,0,Pembrokeshire,,0,Dormant,6662041
+486,Heol Y Celyn Bilingual Primary,CF37 5DB,Primary,"Nursery, Infants & Juniors",Dual Stream,0,Rhondda Cynon Taf,,0,Dormant,6662044
+487,Heolgerrig Community School,CF48 1SB,Primary,"Nursery, Infants & Juniors",English,0,Merthyr Tydfil,,0,Dormant,6662050
+488,Heronsbridge Special School,CF31 3HT,Special,Special,Not Applicable,0,Bridgend,,0,Dormant,6662053
+489,High Cross Primary School,NP10 9AB,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6662054
+490,Hirwaun Primary School,CF44 9NF,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6662059
+491,Holt C.P. School,LL13 9DJ,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,,0,Dormant,6662060
+492,Holton Primary School,CF63 4TF,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,,0,Dormant,6662062
+493,Holy Family R.C. Primary,CF5 3SN,Primary,Infants & Juniors,English,0,Cardiff,Roman Catholic,0,Dormant,6662066
+494,Holy Name Rc School,SA65 9DF,Primary,Infants & Juniors,English,0,Pembrokeshire,Roman Catholic,0,Dormant,6662068
+495,Hook Cp School,SA62 4ND,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,,0,Dormant,6662070
+496,Howardian Primary School,CF23 9NB,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6662075
+497,Howell's School,CF5 2YD,,,,0,Cardiff,,0,Dormant,6662076
+498,Hywel Dda Primary School,CF5 4PD,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6662077
+499,Inspired Learners,CF63 4HP,,,,0,The Vale of Glamorgan,,0,Dormant,6662080
+500,Irfon Valley C.P. School,LD4 4AT,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6662084
+501,Islwyn High School,NP12 0NU,Secondary,Secondary,English,0,Caerphilly,,0,Dormant,6662089
+502,Jenner Park Primary School,CF63 1DG,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,,0,Dormant,6662092
+503,Johnston C P School,SA62 3PU,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,,0,Dormant,6662113
+504,Johnstown Primary School,SA31 3HS,Primary,"Nursery, Infants & Juniors",English,0,Carmarthenshire,,0,Dormant,6662115
+505,Jubilee Park Primary School,NP10 9NL,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6662116
+506,Kings Monkton School,CF24 3XL,,,,0,Cardiff,,0,Dormant,6662122
+507,Kitchener Primary School,CF11 6HT,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6662125
+508,Knelston Primary,SA3 1AR,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6662127
+509,Knighton C.I.W. School,LD7 1HP,Primary,"Nursery, Infants & Juniors",English,0,Powys,Church in Wales,0,Dormant,6662129
+510,Lakeside Primary School,CF23 6HB,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6662147
+511,Lamphey Primary School,SA71 5NW,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,,0,Dormant,6662148
+512,Landsker Education,SA67 7AA,,,,0,Pembrokeshire,,0,Dormant,6662149
+513,Langstone Primary School,NP18 2JU,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6662150
+514,Lansdowne Primary School,CF5 1JY,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6662151
+515,Laugharne V.C.P. School,SA33 4TE,Primary,Infants & Juniors,English,0,Carmarthenshire,Church in Wales,0,Dormant,6662152
+516,Leighton C.P. School,SY21 8HH,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6662153
+517,Lewis School Pengam,CF81 8LJ,Secondary,Secondary,English,0,Caerphilly,,0,Dormant,6662155
+518,Libanus Primary,NP12 1EH,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6663000
+519,Litchard Primary,CF31 1QB,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6663002
+520,Lixwm Church in Wales  Voluntary Aided School,CH8 8NQ,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,Church in Wales,0,Dormant,6663016
+521,Llanarmon Dc School,LL20 7LF,Primary,"Nursery, Infants & Juniors",Welsh,0,Wrexham,,0,Dormant,6663021
+522,Llanbister C.P. School,LD1 6TN,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6663026
+523,Llancaeach Junior School,CF46 6NF,Primary,Juniors,English,0,Caerphilly,,0,Dormant,6663030
+524,Llandaff City Primary School,CF5 2HT,Primary,Infants & Juniors,English,0,Cardiff,Church in Wales,0,Dormant,6663031
+525,Llandinam C.P. School,SY17 5BY,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6663033
+526,Llandogo Primary,NP25 4TJ,Primary,Infants & Juniors,English,0,Monmouthshire,,0,Dormant,6663035
+527,Llandough County Primary,CF64 2QD,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,,0,Dormant,6663036
+528,Llandybie C.P. School,SA18 3JB,Primary,"Nursery, Infants & Juniors",Transitional,0,Carmarthenshire,,0,Dormant,6663037
+529,Llandysilio C.I.W. School,SY22 6RB,Primary,"Nursery, Infants & Juniors",English,0,Powys,Church in Wales,0,Dormant,6663046
+530,Llanedeyrn Primary School,CF23 9JN,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6663050
+531,Llanelwedd Church In Wales Primary School,LD2 3TY,Primary,"Nursery, Infants & Juniors",English,0,Powys,Church in Wales,0,Dormant,6663051
+532,Llanfabon Infants School,CF46 6HL,Primary,Nursery & Infants,English,0,Caerphilly,,0,Dormant,6663301
+533,Llanfaes C.P. School,LD3 8EB,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6663303
+534,Llanfair Primary School,CF71 7LT,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,,0,Dormant,6663317
+535,Llanfechain C.I.W. School,SY22 6UQ,Primary,"Nursery, Infants & Juniors",English,0,Powys,Church in Wales,0,Dormant,6663318
+536,Llanfoist Fawr Primary,NP7 9FD,Primary,Infants & Juniors,English,0,Monmouthshire,,0,Dormant,6663320
+537,Llangadog C.P. School,SA19 9HP,Primary,"Nursery, Infants & Juniors",Welsh,0,Carmarthenshire,,0,Dormant,6663322
+538,Llangain C.P. School,SA33 5AE,Primary,"Nursery, Infants & Juniors",Welsh,0,Carmarthenshire,,0,Dormant,6663323
+539,Llangan Primary School,CF35 5DR,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,,0,Dormant,6664002
+540,Llangattock C.I.W. School,NP8 1PH,Primary,"Nursery, Infants & Juniors",English,0,Powys,Church in Wales,0,Dormant,6664011
+541,Llangattock School Monmouth,NP25 5NG,,,,0,Monmouthshire,,0,Dormant,6664013
+542,Llangatwg Community School,SA10 8DB,Secondary,Secondary,English,0,Neath Port Talbot,,0,Dormant,6664021
+543,Llangedwyn C In W Primary School,SY10 9LD,Primary,"Nursery, Infants & Juniors",English,0,Powys,Church in Wales,0,Dormant,6664022
+544,Llangewydd Junior School,CF31 4JT,Primary,Juniors,English,0,Bridgend,,0,Dormant,6664023
+545,Llangiwg Primary School,SA8 4PJ,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6664024
+546,Llangors C.I.W. School,LD3 7TR,Primary,"Nursery, Infants & Juniors",English,0,Powys,Church in Wales,0,Dormant,6664025
+547,Llangunnor C.P. School,SA31 2NN,Primary,"Nursery, Infants & Juniors",Welsh,0,Carmarthenshire,,0,Dormant,6665500
+548,Llangyfelach Primary School,SA5 7JE,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6665501
+549,Llangynidr C.P. School,NP8 1NY,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6665502
+550,Llangynwyd Primary School,CF34 9TE,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6667001
+551,Llanhari Primary,CF72 9LQ,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6667004
+552,Llanidloes C.P. School,SY18 6EX,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6672281
+553,Llanidloes High School,SY18 6EX,Secondary,Secondary,English with significant Welsh,0,Powys,,0,Dormant,6672285
+554,Llanilltud Faerdref Primary,CF38 1DB,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6672288
+555,Llanishen Fach Primary School,CF14 6SS,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6672289
+556,Llanishen High School,CF14 5YL,Secondary,Secondary,English,0,Cardiff,,0,Dormant,6672291
+557,Llanmartin Junior & Infants,NP18 2HB,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6672293
+558,Llanmiloe C.P. School,SA33 4TU,Primary,Infants & Juniors,English,0,Carmarthenshire,,0,Dormant,6672295
+559,Llanpumsaint School,SA33 6BY,Primary,Infants & Juniors,Welsh,0,Carmarthenshire,,0,Dormant,6672298
+560,Llanrhaeadr Ym Mochnant C.P. School,SY10 0LG,Primary,"Nursery, Infants & Juniors",Dual Stream,0,Powys,,0,Dormant,6672299
+561,Llanrhidian Primary,SA3 1EH,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6672303
+562,Llansannor C/W Primary School,CF71 7SZ,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,Church in Wales,0,Dormant,6672308
+563,Llansantffraid C In W School,SY22 6AE,Primary,"Nursery, Infants & Juniors",English,0,Powys,Church in Wales,0,Dormant,6672309
+564,Llantarnam Community Primary School,NP44 3XB,Primary,"Nursery, Infants & Juniors",English,0,Torfaen,,0,Dormant,6672310
+565,Llantilio Pertholey Cv Primary,NP7 6LZ,Primary,Infants & Juniors,English,0,Monmouthshire,Church in Wales,0,Dormant,6672311
+566,Llantrisant Primary School,CF72 8EL,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6672312
+567,Llanvihangel Crucorney County Primary School,NP7 8DL,Primary,Infants & Juniors,English,0,Monmouthshire,,0,Dormant,6672314
+568,Llanwern High School,NP18 2YE,Secondary,Secondary,English,0,Newport,,0,Dormant,6672315
+569,Llanybydder C.P. School,SA40 9RN,Primary,"Nursery, Infants & Juniors",Welsh,0,Carmarthenshire,,0,Dormant,6672316
+570,Llanyrafon Primary School,NP44 8HW,Primary,Infants & Juniors,English,0,Torfaen,,0,Dormant,6672317
+571,Llechyfedach C.P. School,SA14 6DT,Primary,"Nursery, Infants & Juniors",Welsh,0,Carmarthenshire,,0,Dormant,6672319
+572,Lliswerry High School,NP19 4RP,Secondary,Secondary,English,0,Newport,,0,Dormant,6672323
+573,Llwydcoed Primary School,CF44 0YA,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6672353
+574,Llwyn-Crwn Primary School,CF38 2BE,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6672361
+575,Llwynypia Primary School,CF40 2HL,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6672362
+576,Llysfaen Primary School,CF14 0TB,Primary,Infants & Juniors,English,0,Cardiff,,0,Dormant,6672363
+577,Machen Primary School,CF83 8NA,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6672366
+578,Madras Va School,LL13 0LU,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,Church in Wales,0,Dormant,6672367
+579,Maenclochog Cp School,SA66 7LB,Primary,Infants & Juniors,Welsh,0,Pembrokeshire,,0,Dormant,6672368
+580,Maendy Junior And Infants,NP44 1NH,Primary,"Nursery, Infants & Juniors",English,0,Torfaen,,0,Dormant,6672369
+581,Maes Derw,SA2 0FJ,,,,0,Swansea,,0,Dormant,6672372
+582,Maes Ebbw School,NP20 3DG,Special,Special,Not Applicable,0,Newport,,0,Dormant,6673058
+583,Maes Y Morfa Community Primary School,SA15 2AP,Primary,"Nursery, Infants & Juniors",English,0,Carmarthenshire,,0,Dormant,6673061
+584,Maes Yr Haul Broadlands,CF31 5EG,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6673318
+585,Maes-Y-Coed Primary School,CF37 1EQ,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6674042
+586,Maesglas Primary & Nursery,NP20 3DG,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6674044
+587,Maesgwyn,CF44 8RE,Special,Special,Not Applicable,0,Rhondda Cynon Taf,,0,Dormant,6674047
+588,Maesmarchog Community Primary School,SA10 9LB,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6674048
+589,Maesteg Comprehensive School,CF34 0LQ,Secondary,Secondary,English,0,Bridgend,,0,Dormant,6675500
+590,Maesybryn Primary School,CF38 2NS,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6675501
+591,Maesycwmmer Primary School,CF82 7PU,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6675502
+592,Maesyrhandir C.P. School,SY16 1LH,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6682203
+593,Magor V A Primary School,NP26 3EG,Primary,"Nursery, Infants & Juniors",English,0,Monmouthshire,Church in Wales,0,Dormant,6682209
+594,Maindee Primary,NP19 0AP,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6682212
+595,Malpas Church in Wales Primary School,NP20 6WJ,Primary,"Nursery, Infants & Juniors",English,0,Newport,Church in Wales,0,Dormant,6682214
+596,Malpas Court Primary,NP20 6NS,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6682220
+597,Malpas Park Primary,NP20 6LE,Primary,Infants & Juniors,English,0,Newport,,0,Dormant,6682222
+598,Manorbier V.C.P School,SA70 7SN,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,Church in Wales,0,Dormant,6682223
+599,Marlborough Primary,CF23 5BS,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6682231
+600,Marlowe St David's Education Unit,SA62 6NP,,,,0,Pembrokeshire,,0,Dormant,6682233
+601,Marshfield Primary School,CF3 2UW,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6682242
+602,Mary Immaculate Catholic Primary School,SA61 1PH,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,Roman Catholic,0,Dormant,6682243
+603,Mayals Primary,SA3 5JP,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6682253
+604,Meadowbank Special School,CF14 2QQ,Special,Special,Not Applicable,0,Cardiff,,0,Dormant,6682254
+605,Meadowlane Primary School,CF3 0JZ,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6682258
+606,Meidrim C.P. School,SA33 5QN,Primary,Infants & Juniors,Welsh,0,Carmarthenshire,,0,Dormant,6682260
+607,Meifod C.P. School,SY22 6DF,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6682261
+608,Melin Primary School,SA11 2ED,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6682266
+609,Milford Haven Community Primary School,SA73 2LQ,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,,0,Dormant,6682270
+610,Milford Haven School,SA73 1AE,Secondary,Secondary,English,0,Pembrokeshire,,0,Dormant,6682271
+611,Millbank Primary School,CF5 5AL,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6682273
+612,Milton Primary School,NP19 9HB,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6682385
+613,Minera,LL11 3YE,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,Church in Wales,0,Dormant,6682386
+614,Model Church In Wales School,SA31 3EQ,Primary,"Nursery, Infants & Juniors",English with significant Welsh,0,Carmarthenshire,Church in Wales,0,Dormant,6682388
+615,Monkton Priory C.P. School,SA71 4LS,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,,0,Dormant,6682389
+616,Monmouth Comprehensive School,NP25 3YT,Secondary,Secondary,English,0,Monmouthshire,,0,Dormant,6682391
+617,Monmouth School for Boys,NP25 3XP,,,,0,Monmouthshire,,0,Dormant,6682392
+618,Monmouth School For Girls,NP25 5XT,,,,0,Monmouthshire,,0,Dormant,6682393
+619,Monmouth Schools Pre-Prep & Nursery,NP25 3SY,,,,0,Monmouthshire,,0,Dormant,6682395
+620,Monmouthshire Pupil Referral Service,NP16 5LL,,,,0,Monmouthshire,,0,Dormant,6682396
+621,Monnow Primary,NP20 7SQ,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6682397
+622,Montgomery C.I.W. School,SY15 6QA,Primary,"Nursery, Infants & Juniors",English,0,Powys,Church in Wales,0,Dormant,6683035
+623,Moorland Primary,CF24 2LJ,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6683036
+624,Morriston Comprehensive,SA6 6NH,Secondary,Secondary,English,0,Swansea,,0,Dormant,6683040
+625,Morriston Primary School,SA6 8EF,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6683042
+626,Mount Pleasant Primary,NP10 0AB,Primary,Infants & Juniors,English,0,Newport,,0,Dormant,6683050
+627,Mount Street C.P. Infants,LD3 7NG,Primary,Nursery & Infants,English,0,Powys,,0,Dormant,6683055
+628,Mount Street C.P. Junior,LD3 7LU,Primary,Juniors,English,0,Powys,,0,Dormant,6683058
+629,Mount Stuart Primary School,CF10 5BS,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6683059
+630,Mountain Ash Comprehensive School,CF45 4DG,Secondary,Secondary,English,0,Rhondda Cynon Taf,,0,Dormant,6683060
+631,Mountain Lane Primary School,CH7 3JA,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6683061
+632,Myddelton College,LL16 3EN,,,,0,Denbighshire,,0,Dormant,6683311
+633,Mynydd Cynffig Primary School,CF33 6ET,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6683313
+634,Mynydd Haf School,CF83 8BY,,,,1,Caerphilly,,0,Dormant,6683314
+635,Myrddin C.P. School,SA31 1TE,Primary,"Nursery, Infants & Juniors",English,0,Carmarthenshire,,0,Dormant,6683315
+636,Nannerch V.C.P. School,CH7 5RD,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,Church in Wales,0,Dormant,6683319
+637,Nant Celyn Primary School,NP44 7DJ,Primary,"Nursery, Infants & Juniors",English,0,Torfaen,,0,Dormant,6683320
+638,Nant-y-cwm Steiner School,SA66 7QJ,,,,0,Carmarthenshire,,0,Dormant,6684031
+639,Nantyffyllon Primary School,CF34 0ET,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6684035
+640,Nantymoel Primary School,CF32 7PL,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6684038
+641,Narberth Cp School,SA67 7FE,Primary,"Nursery, Infants & Juniors",Dual Stream,0,Pembrokeshire,,0,Dormant,6684063
+642,Nercwys Va,CH7 4EL,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,Church in Wales,0,Dormant,6684512
+643,New Inn Primary School,NP4 0NG,Primary,"Nursery, Infants & Juniors",English,0,Torfaen,,0,Dormant,6685500
+644,Newbridge School,NP11 5FR,Secondary,Secondary,English,0,Caerphilly,,0,Dormant,6685501
+645,Newbridge-On-Wye Church In Wales School,LD1 6LD,Primary,"Nursery, Infants & Juniors",English,0,Powys,Church in Wales,0,Dormant,6685900
+646,Newport Nursery School,NP19 7EJ,Nursery,Nursery,,0,Newport,,0,Dormant,6691000
+647,Newton Primary,CF36 5BL,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6692000
+648,Newton Primary School,SA3 4UE,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6692001
+649,Newtown High School,SY16 1JE,Secondary,Secondary,English,0,Powys,,0,Dormant,6692003
+650,Neyland Community School,SA73 1TH,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,,0,Dormant,6692006
+651,Ninian Park Primary School,CF11 8TF,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6692007
+652,Noddfa,LL11 4NT,,,,0,Wrexham,,0,Dormant,6692008
+653,Northop Hall,CH7 6HS,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6692009
+654,Nottage County Primary,CF36 3ED,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6692014
+655,Oak Field Primary And Nursery School,CF62 9DU,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,,0,Dormant,6692018
+656,Oakfield Primary School,CF3 0AA,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6692019
+657,Oaklands Primary School,CF44 6TF,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6692020
+658,Oaklea Grange School,LL12 9RP,,,,0,Wrexham,,0,Dormant,6692023
+659,Oakleigh House School,SA2 0RL,,,,0,Swansea,,0,Dormant,6692024
+660,Oakmont School,CF11 0SN,,,,0,Cardiff,,0,Dormant,6692034
+661,Olchfa School,SA2 7AB,Secondary,Secondary,English,0,Swansea,,0,Dormant,6692042
+662,Old Road C.P. School,SA15 3HW,Primary,"Nursery, Infants & Juniors",English,0,Carmarthenshire,,0,Dormant,6692043
+663,Oldcastle Primary School,CF31 3ED,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6692044
+664,OneSchool Global UK Newtown Campus,SY16 4EJ,,,,0,Powys,,0,Dormant,6692050
+665,OneSchool Global UK Swansea Campus,SA6 6JA,,,,0,Swansea,,0,Dormant,6692052
+666,Options Kinsale,CH8 9DX,,,,1,Flintshire,,0,Dormant,6692057
+667,Osbaston Church In Wales School,NP25 3AX,Primary,Infants & Juniors,English,0,Monmouthshire,Church in Wales,0,Dormant,6692061
+668,Our Lady & St Michael's RC,NP7 5UD,Primary,Infants & Juniors,English,0,Monmouthshire,Roman Catholic,0,Dormant,6692065
+669,Our Lady of the Angels Primary RC School,NP44 3JR,Primary,"Nursery, Infants & Juniors",English,0,Torfaen,Roman Catholic,0,Dormant,6692067
+670,Our Lady's R.C.,CF45 3UA,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,Roman Catholic,0,Dormant,6692080
+671,Owen Jones Cp,CH7 6AU,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6692098
+672,Oystermouth Primary School,SA3 4BE,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6692104
+673,Padre Pio Rc Primary School,NP4 6HL,Primary,Infants & Juniors,English,0,Torfaen,Roman Catholic,0,Dormant,6692109
+674,Palmerston Primary School,CF63 2XL,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,,0,Dormant,6692112
+675,Pantside Primary,NP11 5DE,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6692114
+676,Pantysgallog Primary School,CF48 2AD,Primary,"Nursery, Infants & Juniors",English,0,Merthyr Tydfil,,0,Dormant,6692116
+677,Parc Primary School,CF42 6LY,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6692119
+678,Parc Y Tywyn School,SA16 0AL,Primary,"Nursery, Infants & Juniors",Welsh,0,Carmarthenshire,,0,Dormant,6692120
+679,Parclewis Primary School,CF37 1BE,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6692121
+680,Park Community Primary School Llay,LL12 0TR,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,,0,Dormant,6692123
+681,Park Lane Special School,CF44 8HN,Special,Special,Not Applicable,0,Rhondda Cynon Taf,,0,Dormant,6692128
+682,Park Primary,CF81 8PN,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6692131
+683,Parkland Primary School,SA2 8NG,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6692135
+684,Pembrey C.P. School,SA16 0TP,Primary,"Nursery, Infants & Juniors",English,0,Carmarthenshire,,0,Dormant,6692159
+685,Pembroke Dock Community School,SA72 6LQ,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,,0,Dormant,6692166
+686,Pembroke Primary,NP16 5JP,Primary,"Nursery, Infants & Juniors",English,0,Monmouthshire,,0,Dormant,6692167
+687,Pembrokeshire Learning Centre,SA73 1SH,,,,0,Pembrokeshire,,0,Dormant,6692168
+688,Pen Afan Primary,SA13 3YE,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6692169
+689,Pen Coch,CH6 5DL,Special,Special,Not Applicable,0,Flintshire,,0,Dormant,6692171
+690,Pen-y-Bryn Primary School,CF3 5TP,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6692175
+691,Pen-y-cwm Special School,NP23 6AN,Special,Special,Not Applicable,0,Blaenau Gwent,,0,Dormant,6692176
+692,Pen-Y-Fro,SA2 7UF,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6692178
+693,Penarlag Cp,CH5 3RQ,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6692179
+694,Pencaerau Primary,CF5 5QN,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6692180
+695,Penclawdd Primary School,SA4 3FH,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6692181
+696,Pencoed Comprehensive,CF35 5LZ,Secondary,Secondary,English,0,Bridgend,,0,Dormant,6692182
+697,Pencoed Primary School,CF35 6RH,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6692183
+698,Pencoedtre High School,CF62 9YQ,Secondary,Secondary,English,0,The Vale of Glamorgan,,0,Dormant,6692184
+699,Penderyn Primary,CF44 9JW,Primary,"Nursery, Infants & Juniors",Welsh,0,Rhondda Cynon Taf,,0,Dormant,6692185
+700,Pendoylan C/W Primary School,CF71 7UJ,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,Church in Wales,0,Dormant,6692187
+701,Pengam Primary,NP12 3ST,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6692188
+702,Pengelli Primary,SA4 4GY,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6692189
+703,Penglais School,SY23 3AW,Secondary,Secondary,English,0,Ceredigion,,0,Dormant,6692192
+704,Penllergaer Primary School,SA4 9DB,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6692193
+705,Penllwyn Primary,NP12 2NT,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6692194
+706,Pennar Community School,SA72 6SL,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,,0,Dormant,6692370
+707,Pennard Primary,SA3 2AD,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6692371
+708,Penpych Community Primary Scho,CF42 5SD,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6692373
+709,Penrhyn Church in Wales Voluntary Controlled School,SA71 5RD,Primary,"Nursery, Infants & Juniors",English with significant Welsh,0,Pembrokeshire,Church in Wales,0,Dormant,6692375
+710,Pentip V.A. C.I.W. Primary School,SA15 3BL,Primary,"Nursery, Infants & Juniors",English,0,Carmarthenshire,Church in Wales,0,Dormant,6692380
+711,Pentre Ciw Voluntary Controlled,LL14 5AW,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,Church in Wales,0,Dormant,6692384
+712,Pentre’r Graig Primary School,SA6 6HY,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6692385
+713,Pentrebane Primary School,CF5 3SG,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6692386
+714,Pentrechwyth Primary School,SA1 7AP,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6692387
+715,Pentrehafod School,SA1 2NN,Secondary,Secondary,English,0,Swansea,,0,Dormant,6692388
+716,Pentrepoeth Primary,NP10 8JN,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6692389
+717,Pentwynmawr Primary School,NP11 4HJ,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6692390
+718,Pentyrch Primary,CF15 9QL,Primary,Infants & Juniors,English,0,Cardiff,,0,Dormant,6692391
+719,Penycae Community Primary School,LL14 2PF,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,,0,Dormant,6692392
+720,Penyfai Church In Wales,CF31 4LX,Primary,Infants & Juniors,English,0,Bridgend,Church in Wales,0,Dormant,6692393
+721,Penygaer Primary School,SA14 8RS,Primary,"Nursery, Infants & Juniors",English,0,Carmarthenshire,,0,Dormant,6692394
+722,Penygarn Community Primary School,NP4 8JR,Primary,"Nursery, Infants & Juniors",English,0,Torfaen,,0,Dormant,6692395
+723,Penygawsi Primary School,CF72 8PZ,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6692396
+724,Penygelli C P School,LL11 3HA,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,,0,Dormant,6693000
+725,Penygloddfa C.P. School,SY16 2DF,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6693003
+726,Penygroes C.P. School,SA14 7NT,Primary,Infants & Juniors,Welsh,0,Carmarthenshire,,0,Dormant,6693004
+727,Penyrenglyn Primary,CF42 5AW,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6693013
+728,Penyrheol Comprehensive School,SA4 4FG,Secondary,Secondary,English,0,Swansea,,0,Dormant,6693026
+729,Penyrheol Primary School,SA4 4YG,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6693300
+730,Penywaun Community School,CF44 9DR,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6693301
+731,Peter Lea Primary School,CF5 3NP,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6693321
+732,Peterston-Super-Ely Primary,CF5 6LP,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,Church in Wales,0,Dormant,6693322
+733,Phillipstown Primary School,NP24 6XE,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6694029
+734,Pil Primary,CF33 6AB,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6694050
+735,Pillgwenlly Primary School,NP20 2FT,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6694052
+736,Plas Derwin Flintshire Portfolio PPRU's,CH5 1EB,,,,0,Flintshire,,0,Dormant,6694053
+737,Plasmarl Primary School,SA6 8LH,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6694054
+738,Plasyfelin Primary School,CF83 3FT,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6694060
+739,Pontarddulais Primary School,SA4 8JD,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6694064
+740,Ponthir Church in Wales School,NP18 1GA,Primary,Infants & Juniors,English,0,Torfaen,Church in Wales,0,Dormant,6694065
+741,Pontiets C.P. School,SA15 5UB,Primary,Infants & Juniors,Welsh,0,Carmarthenshire,,0,Dormant,6694512
+742,Pontllanfraith Primary School,NP12 2DN,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6694600
+743,Pontlliw Primary,SA4 9FA,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6697000
+744,Pontnewydd Primary & Nursery,NP44 1JW,Primary,"Nursery, Infants & Juniors",English,0,Torfaen,,0,Dormant,6702006
+745,Pontprennau Primary School,CF23 8LL,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6702008
+746,Pontyclun Primary,CF72 9EG,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6702021
+747,Pontygwaith Primary School,CF43 3LY,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6702023
+748,Portfield Special School,SA61 1BS,Special,Special,Not Applicable,0,Pembrokeshire,,0,Dormant,6702027
+749,Porth Community School,CF39 0BS,Middle,Middle,English,0,Rhondda Cynon Taf,,0,Dormant,6702032
+750,Porthcawl Comprehensive School,CF36 3ES,Secondary,Secondary,English,0,Bridgend,,0,Dormant,6702036
+751,Porthcawl Primary School,CF36 5EY,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6702040
+752,Portmead Primary School,SA5 5LA,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6702042
+753,Powys Pupil Referral Unit,LD1 5LG,,,,0,Powys,,0,Dormant,6702048
+754,Prendergast Cp School,SA61 2RB,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,,0,Dormant,6702051
+755,Prestatyn High School,LL19 8RS,Secondary,Secondary,English,0,Denbighshire,,0,Dormant,6702054
+756,Presteigne C.P. School,LD8 2NH,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6702055
+757,Priority Childcare,SA10 6JQ,,,,0,Swansea,,0,Dormant,6702059
+758,Priory Church In Wales School,LD3 9EU,Primary,"Nursery, Infants & Juniors",English,0,Powys,Church in Wales,0,Dormant,6702063
+759,Puncheston Cp School,SA62 5RL,Primary,Infants & Juniors,Welsh,0,Pembrokeshire,,0,Dormant,6702065
+760,Pwll C.P. School,SA15 4AL,Primary,"Nursery, Infants & Juniors",English,0,Carmarthenshire,,0,Dormant,6702067
+761,Queen Elizabeth High School,SA31 3NL,Secondary,Secondary,English with significant Welsh,0,Carmarthenshire,,0,Dormant,6702069
+762,Queensferry Community Primary School,CH5 1SA,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6702071
+763,Radnor Primary School,CF5 1RB,Primary,Infants & Juniors,English,0,Cardiff,,0,Dormant,6702073
+764,Radnor Valley C.P. School,LD8 2SS,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6702075
+765,Radyr Primary School,CF15 8DF,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6702077
+766,Raglan Primary,NP15 2EN,Primary,Infants & Juniors,English,0,Monmouthshire,Church in Wales,0,Dormant,6702082
+767,Redhill High School,SA66 7TF,,,,0,Pembrokeshire,,0,Dormant,6702086
+768,Redhill Preparatory School,SA61 2UR,,,,0,Pembrokeshire,,0,Dormant,6702092
+769,Rhayader C.I.W. School,LD6 5LT,Primary,"Nursery, Infants & Juniors",Dual Stream,0,Powys,Church in Wales,0,Dormant,6702095
+770,Rhigos Primary School,CF44 9YY,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6702096
+771,Rhiw Syr Dafydd Primary School,NP12 0NA,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6702098
+772,Rhiwbeina Primary School,CF14 6HL,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6702105
+773,Rhos Helyg School,CH7 6PJ,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6702108
+774,Rhos Primary School,SA8 3EB,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6702109
+775,Rhos Street Cp School,LL15 1QQ,Primary,"Nursery, Infants & Juniors",English,0,Denbighshire,,0,Dormant,6702120
+776,Rhos Y Fedwen,NP23 5TA,Primary,"Nursery, Infants & Juniors",English,0,Blaenau Gwent,,0,Dormant,6702157
+777,Rhosddu County Primary,LL11 2NB,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,,0,Dormant,6702159
+778,Rhosnesni High School,LL13 9ET,Secondary,Secondary,English,0,Wrexham,,0,Dormant,6702167
+779,Rhostyllen Cp School,LL14 4AN,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,,0,Dormant,6702172
+780,Rhosymedre Community Primary,LL14 3EG,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,,0,Dormant,6702174
+781,Rhws County Primary School,CF62 3DS,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,,0,Dormant,6702176
+782,Rhydri Primary School,CF83 3DF,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6702186
+783,Rhydypenau Primary School,CF14 0NX,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6702192
+784,Rhyl High School,LL18 4BY,Secondary,Secondary,English,0,Denbighshire,,0,Dormant,6702211
+785,Richmond Park Primary School,SA31 1NB,Primary,"Nursery, Infants & Juniors",English,0,Carmarthenshire,,0,Dormant,6702212
+786,Ringland Primary,NP19 9LU,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6702215
+787,Risca Primary,NP11 6DB,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6702217
+788,Riverbank School,CF5 5AQ,Special,Special,English,0,Caerphilly,,0,Dormant,6702219
+789,Roch Cp School,SA62 6JU,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,,0,Dormant,6702225
+790,Rogerstone Primary,NP10 9YX,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6702226
+791,Romilly Primary School,CF62 6LF,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,,0,Dormant,6702231
+792,Rougemont School,NP20 6QB,,,,0,Newport,,0,Dormant,6702232
+793,Rumney Primary,CF3 3HD,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6702233
+794,Ruthin School,LL15 1EE,,,,0,Denbighshire,,0,Dormant,6702234
+795,Rydal Penrhos,LL29 7BT,,,,0,Conwy,,0,Dormant,6702235
+796,S.S.Gabriel And Raphael Prim,CF40 1BJ,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,Roman Catholic,0,Dormant,6702236
+797,Sageston Community Primary School,SA70 8SH,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,,0,Dormant,6702237
+798,Saltney Ferry Cp,CH4 0BN,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6702238
+799,Sandfields Primary School,SA12 6AJ,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6702239
+800,Sandycroft Cp,CH5 2EH,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6702240
+801,Saundersfoot Cp School,SA69 9HB,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,,0,Dormant,6702241
+802,Sea View Primary School,SA1 6TZ,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6702242
+803,Sealand Cp School,CH5 2HH,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6702243
+804,Sennybridge C.P. School,LD3 8RS,Primary,"Nursery, Infants & Juniors",Dual Stream,0,Powys,,0,Dormant,6702244
+805,Severn Primary,CF11 9DZ,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6702245
+806,Shirenewton Primary School,NP16 6RN,Primary,Infants & Juniors,English,0,Monmouthshire,,0,Dormant,6702246
+807,Sketty Primary School,SA2 9HD,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6702247
+808,Sofrydd Primary,NP11 5DW,Primary,"Nursery, Infants & Juniors",English,0,Blaenau Gwent,,0,Dormant,6703303
+809,Somerton Primary,NP19 9AB,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6703305
+810,South Point Primary School,CF62 3FD,Primary,Infants & Juniors,English,0,The Vale of Glamorgan,,0,Dormant,6703306
+811,Southdown Cp,CH7 2NP,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6703308
+812,Spittal Church In Wales Voluntary Controlled School,SA62 5QR,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,Church in Wales,0,Dormant,6703309
+813,Sporting Chance,NP20 2HZ,,,,0,Newport,,0,Dormant,6704031
+814,Springwood Primary School,CF23 9LS,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6704032
+815,St Andrew's C/W Primary School,CF64 4HB,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,Church in Wales,0,Dormant,6704043
+816,St Andrew's Primary School,NP19 0GR,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6704044
+817,St Anne's Catholic Primary,LL13 8TH,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,Roman Catholic,0,Dormant,6704062
+818,St Anthony's Catholic Primary,CH4 8SG,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,Roman Catholic,0,Dormant,6704063
+819,St Asaph Infants School,LL17 0RL,Primary,Nursery & Infants,English,0,Denbighshire,Church in Wales,0,Dormant,6704069
+820,St Athan Primary School,CF62 4PG,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,,0,Dormant,6704072
+821,St Bernadettes Primary School,CF23 7JB,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,Roman Catholic,0,Dormant,6704074
+822,St Brides C W Primary School,CF32 0TB,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,Church in Wales,0,Dormant,6704075
+823,St Brigid's School,LL16 4BH,Middle,Middle,English,0,Denbighshire,Roman Catholic,0,Dormant,6704076
+824,St Cadoc's Catholic Primary,CF3 5NX,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,Roman Catholic,0,Dormant,6704078
+825,St Chad's Church In Wales Aided School,SY13 3DG,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,Church in Wales,0,Dormant,6707000
+826,St Christophers School,LL13 7BW,Special,Special,Not Applicable,0,Wrexham,,0,Dormant,6707008
+827,St Clare's School,CF36 5NR,,,,0,Bridgend,,0,Dormant,6712100
+828,St Cyres Comprehensive School,CF64 2XP,Secondary,Secondary,English,0,The Vale of Glamorgan,,0,Dormant,6712106
+829,St David's C/W Primary School,CF23 7ED,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,Church in Wales,0,Dormant,6712110
+830,St David's Church-In-Wales,CF71 7NL,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,Church in Wales,0,Dormant,6712128
+831,St David's College,LL30 1RD,,,,0,Conwy,,0,Dormant,6712129
+832,St Dogmaels Cp,SA43 3ET,Primary,"Nursery, Infants & Juniors",Welsh,0,Pembrokeshire,,0,Dormant,6712134
+833,St Fagans Church In Wales,CF5 4SZ,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,Church in Wales,0,Dormant,6712137
+834,St Florence Vc School,SA70 8LY,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,Church in Wales,0,Dormant,6712138
+835,St Gerards School Trust,LL57 2EL,,,,0,Gwynedd,,0,Dormant,6712142
+836,St Giles Controlled Primary School,LL13 7DG,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,Church in Wales,0,Dormant,6712144
+837,St Gwladys Bargoed School,CF81 8RP,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6712148
+838,St Helen's Catholic Primary School,CF63 4EH,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,Roman Catholic,0,Dormant,6712149
+839,St Helen's Primary School,SA1 3TY,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6712150
+840,St Helens Rc Primary,CF83 1QH,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,Roman Catholic,0,Dormant,6712155
+841,St Illtyd Primary School,CF61 1ST,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,,0,Dormant,6712158
+842,St Illtyds Primary,SA1 7DG,Primary,"Nursery, Infants & Juniors",English,0,Swansea,Roman Catholic,0,Dormant,6712161
+843,St John Lloyd,CF3 1TA,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,Roman Catholic,0,Dormant,6712173
+844,St John Lloyd Catholic Comprehensive School,SA14 8SD,Secondary,Secondary,English,0,Carmarthenshire,Roman Catholic,0,Dormant,6712175
+845,St John The Baptist Va School,CH4 0EN,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,Church in Wales,0,Dormant,6712178
+846,St John's College,CF3 5YX,,,,0,Cardiff,,0,Dormant,6712181
+847,St Joseph's Catholic And Anglican High,LL13 7EN,Secondary,Secondary,English,0,Wrexham,Roman Catholic & Anglican,0,Dormant,6712187
+848,St Joseph's Catholic Infant School,SA12 6LF,Primary,Nursery & Infants,English,0,Neath Port Talbot,Roman Catholic,0,Dormant,6712191
+849,St Joseph's Catholic Junior School,SA12 6YN,Primary,Juniors,English,0,Neath Port Talbot,Roman Catholic,0,Dormant,6712200
+850,St Joseph's R.C. Primary (Clydach),SA6 5NX,Primary,"Nursery, Infants & Juniors",English,0,Swansea,Roman Catholic,0,Active,6712203
+851,St Joseph's RC School and 6th Form Centre,SA12 6EY,Secondary,Secondary,English,0,Neath Port Talbot,Roman Catholic,0,Dormant,6712205
+852,St Josephs R.C. Jnr. & Infts,NP19 8FW,Primary,Infants & Juniors,English,0,Newport,Roman Catholic,0,Dormant,6712208
+853,St Martin's School,CF83 1UW,Secondary,Secondary,English,0,Caerphilly,,0,Dormant,6712221
+854,St Mary The Virgin C/W Primary School,CF10 5HB,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,Church in Wales,0,Dormant,6712230
+855,St Mary's,CH6 5JZ,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,Roman Catholic,0,Dormant,6712231
+856,St Mary's Catholic Primary School (Llanelli),SA14 8SD,Primary,"Nursery, Infants & Juniors",English,0,Carmarthenshire,Roman Catholic,0,Dormant,6712232
+857,St Mary's Church In Wales,LL14 6LE,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,Church in Wales,0,Dormant,6712233
+858,St Mary's Overton,LL13 0ES,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,Church in Wales,0,Dormant,6712234
+859,St Mary's R C Primary School,CF31 4JW,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,Roman Catholic,0,Dormant,6712235
+860,St Mary's R.C. Primary School (Carmarthen),SA31 3DE,Primary,"Nursery, Infants & Juniors",English,0,Carmarthenshire,Roman Catholic,0,Dormant,6712236
+861,St Mary's R.C.P.School,NP16 5JE,Primary,Infants & Juniors,English,0,Monmouthshire,Roman Catholic,0,Dormant,6712237
+862,St Mary's Rc Primary,LL13 7NA,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,Roman Catholic,0,Dormant,6712238
+863,St Mary's Roman Catholic,NP23 4EF,Primary,"Nursery, Infants & Juniors",English,0,Blaenau Gwent,Roman Catholic,0,Dormant,6712239
+864,St Mary`s R.C. (A) School,SY16 2EH,Primary,"Nursery, Infants & Juniors",English,0,Powys,Roman Catholic,0,Dormant,6712240
+865,St Marys Primary School,NP20 5HJ,Primary,Infants & Juniors,English,0,Newport,Roman Catholic,0,Dormant,6712241
+866,St Michael's Rc Primary School,NP20 2LW,Primary,"Nursery, Infants & Juniors",English,0,Newport,Roman Catholic,0,Dormant,6712242
+867,St Michael's School,SA14 9TU,,,,0,Carmarthenshire,,0,Dormant,6713309
+868,St Michaels Primary,CF37 1SP,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,Roman Catholic,0,Dormant,6713310
+869,St Monicas C/W Primary School,CF14 3JL,Primary,Infants & Juniors,English,0,Cardiff,Church in Wales,0,Dormant,6713311
+870,St Nicholas C/W Primary School,CF5 6SG,Primary,Infants & Juniors,English,0,The Vale of Glamorgan,Church in Wales,0,Dormant,6713313
+871,St Patrick's R C School,CF11 6NA,Primary,Infants & Juniors,English,0,Cardiff,Roman Catholic,0,Dormant,6713314
+872,St Paul's Voluntary Aided,LL13 9RL,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,Church in Wales,0,Dormant,6714064
+873,St Peter's School,LL12 0EE,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,Church in Wales,0,Dormant,6714065
+874,St Richard Gwyn Catholic High School,CF63 1BL,Secondary,Secondary,English,0,The Vale of Glamorgan,Roman Catholic,0,Dormant,6714067
+875,St Teilo's C-In-W High School,CF23 9PD,Secondary,Secondary,English,0,Cardiff,Church in Wales,0,Dormant,6714601
+876,St Therese's Catholic Primary School,SA12 7HL,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,Roman Catholic,0,Dormant,6715500
+877,St Thomas Community Primary School,SA1 8EZ,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6715501
+878,St Winefrides,CH8 7NJ,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,Roman Catholic,0,Dormant,6715502
+879,St. Albans R.C. High School,NP4 6XG,Secondary,Secondary,English,0,Torfaen,Roman Catholic,0,Dormant,6717006
+880,St. David's High School,CH4 0AE,Secondary,Secondary,English,0,Flintshire,,0,Dormant,6717008
+881,St. David's Rc Primary School,SA3 5TS,Primary,"Nursery, Infants & Juniors",English,0,Swansea,Roman Catholic,0,Dormant,6722046
+882,St. Davids Cwmbran R.C. School,NP44 1UF,Primary,"Nursery, Infants & Juniors",English,0,Torfaen,Roman Catholic,0,Dormant,6722051
+883,St. Davids Primary,NP20 3AQ,Primary,Infants & Juniors,English,0,Newport,Roman Catholic,0,Dormant,6722055
+884,St. Ethelwolds,CH5 1NG,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,Church in Wales,0,Dormant,6722086
+886,St. Gabriel's R.C.,NP19 9PQ,Primary,Infants & Juniors,English,0,Newport,Roman Catholic,0,Dormant,6722103
+887,St. Illtyd's Primary School,NP13 2JT,Primary,"Nursery, Infants & Juniors",English,0,Blaenau Gwent,,0,Dormant,6722117
+888,St. Joseph's R.C. High School,NP10 8XH,Secondary,Secondary,English,0,Newport,Roman Catholic,0,Dormant,6722122
+889,St. Joseph's R.C. Primary,NP22 3RU,Primary,"Nursery, Infants & Juniors",English,0,Blaenau Gwent,Roman Catholic,0,Dormant,6722129
+890,St. Joseph's Rc Primary School,CF64 2TQ,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,Roman Catholic,0,Dormant,6722146
+891,St. Joseph's RC Primary School,CF14 3BL,Primary,Infants & Juniors,English,0,Cardiff,Roman Catholic,0,Dormant,6722149
+892,St. Julians Primary School,NP19 7UB,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6722172
+893,St. Margaret's Catholic Primary School,CF44 7PP,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,Roman Catholic,0,Dormant,6722178
+894,St. Mark's V. A. School,SA61 1JX,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,Church in Wales,0,Dormant,6722185
+895,St. Mary's Church School,NP23 4SF,Primary,"Nursery, Infants & Juniors",English,0,Blaenau Gwent,Church in Wales,0,Dormant,6722194
+896,St. Mary's R.C. Primary School,CF11 9EF,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,Roman Catholic,0,Dormant,6722220
+897,St. Mary`s & St. Patrick`s,CF34 9AY,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,Roman Catholic,0,Dormant,6722227
+898,St. Mellons Church In Wales Primary,CF3 5TP,Primary,Infants & Juniors,English,0,Cardiff,Church in Wales,0,Dormant,6722232
+899,St. Michael's C.I.W. School,SY16 4NP,Primary,"Nursery, Infants & Juniors",English,0,Powys,Church in Wales,0,Dormant,6722256
+900,St. Oswalds VA School,SA68 0SG,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,Church in Wales,0,Dormant,6722259
+901,St. Peter's Primary School,CF24 3SP,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,Roman Catholic,0,Dormant,6722275
+902,St. Richard Gwyn Catholic High School,CH6 5JZ,Secondary,Secondary,English,0,Flintshire,Roman Catholic,0,Dormant,6722279
+903,St. Robert's Rc Primary,CF32 9AB,Primary,Infants & Juniors,English,0,Bridgend,Roman Catholic,0,Dormant,6722288
+904,St. Teilo's Catholic Primary School,SA70 7LJ,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,Roman Catholic,0,Dormant,6722292
+905,St. Woolos Primary,NP20 4DW,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6722296
+906,St.Aidan's V.A. School,SA62 4PS,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,Church in Wales,0,Dormant,6722298
+907,St.John Baptist High School,CF44 8BW,Secondary,Secondary,English,0,Rhondda Cynon Taf,Church in Wales,0,Dormant,6722300
+908,St.Paul's C/W Primary School,CF11 7EU,Primary,Infants & Juniors,English,0,Cardiff,Church in Wales,0,Dormant,6722301
+909,Stacey Primary School,CF24 1DW,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6722304
+910,Stanwell School,CF64 2XL,Secondary,Secondary,English,0,The Vale of Glamorgan,,0,Dormant,6722342
+911,Stebonheath C.P. School,SA15 1NB,Primary,"Nursery, Infants & Juniors",English,0,Carmarthenshire,,0,Dormant,6722358
+912,Stepaside C. P. School,SA68 0UG,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,,0,Dormant,6722363
+913,Sully Primary School,CF64 5SU,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,,0,Dormant,6722367
+914,Summergil House School,LD8 2PT,,,,1,Powys,,0,Dormant,6722368
+915,Swansea Sixth Form College,SA1 5SG,,,,0,Swansea,,0,Dormant,6722369
+916,Swiss Valley C.P. School,SA14 8DS,Primary,"Nursery, Infants & Juniors",English with significant Welsh,0,Carmarthenshire,,0,Dormant,6722370
+917,Sychdyn Cp,CH7 6ED,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6722371
+918,Tai Educational Centre,CF40 1pQ,,,,0,Rhondda Cynon Taf,,0,Dormant,6722372
+919,Tairgwaith Primary School,SA18 1UU,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6722373
+920,Talley C.P School,SA19 7YH,Primary,"Nursery, Infants & Juniors",Welsh,0,Carmarthenshire,,0,Dormant,6722374
+921,Talocher School,NP25 4DN,,,,1,Monmouthshire,,0,Dormant,6722375
+922,Talycopa Primary School,SA7 9RZ,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6722376
+923,Tarren School,SA13 3PB,,,,0,Neath Port Talbot,,0,Dormant,6723013
+924,Tavernspite Cp School,SA34 0NL,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,,0,Dormant,6723311
+925,Templeton Cp School,SA67 8RS,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,,0,Dormant,6723315
+926,Tenby Church in Wales VC Primary School,SA70 8BZ,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,Church in Wales,0,Dormant,6723322
+927,Teresa House,LL53 5PS,,,,1,Gwynedd,,0,Dormant,6723323
+928,Terrace Road Primary School,SA1 6JD,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6724059
+929,The Branas School,LL21 0TA,,,,1,Denbighshire,,0,Dormant,6724068
+930,The Bridge Alternative Portfolio PRU,CF32 9NZ,,,,0,Bridgend,,0,Dormant,6724071
+931,The Cathedral School,CF5 2YH,,,,0,Cardiff,,0,Dormant,6724076
+932,The Court School,CF14 5UX,Special,Special,Not Applicable,0,Cardiff,,0,Dormant,6724078
+933,The Dell Primary,NP16 5UQ,Primary,Infants & Juniors,English,0,Monmouthshire,,0,Dormant,6724080
+934,The Haven,CH7 4AE,,,,1,Flintshire,,0,Dormant,6724085
+935,The Hollies School,CF23 7XG,Special,Special,Not Applicable,0,Cardiff,,0,Dormant,6724086
+936,The John Frost School,NP10 8YD,Secondary,Secondary,English,0,Newport,,0,Dormant,6724601
+937,The Maelor School,LL13 0LU,Secondary,Secondary,English,0,Wrexham,,0,Dormant,6727003
+938,The Pontypridd High School,CF37 4SF,Secondary,Secondary,English,0,Rhondda Cynon Taf,,0,Dormant,6727012
+939,The Potteries,SY15 6JH,,,,0,Powys,,0,Dormant,6732109
+940,The River Centre Learning Community,NP23 6EH,Special,Special,Not Applicable,0,Blaenau Gwent,,0,Dormant,6732111
+941,The Rofft Cp School,LL12 8LA,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,,0,Dormant,6732114
+942,Thornhill Primary School,CF14 9LA,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6732115
+943,Thornwell Primary School,NP16 5NT,Primary,"Nursery, Infants & Juniors",English,0,Monmouthshire,,0,Dormant,6732117
+944,Tiryberth Primary,CF82 8AU,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6732118
+945,Ton Pentre Infants,CF41 7LS,Primary,Nursery & Infants,English,0,Rhondda Cynon Taf,,0,Dormant,6732120
+946,Ton Pentre Junior School,CF41 7EL,Primary,Juniors,English,0,Rhondda Cynon Taf,,0,Dormant,6732122
+947,Ton-yr-Ywen Primary School,CF14 4HG,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6732124
+948,Tondu Primary School,CF32 9BE,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6732126
+949,Tongwynlais Primary School,CF15 7LF,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6732127
+950,Tonnau Primary Community School,SA11 3EJ,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6732128
+951,Tonyrefail Community School,CF39 8HG,Middle,Middle,English,0,Rhondda Cynon Taf,,0,Dormant,6732131
+952,Tonysguboriau Primary School,CF72 8AA,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6732133
+953,Townhill Primary School,SA1 6PT,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6732136
+954,Trallwn Primary School,SA7 9UJ,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6732138
+955,Trallwng Infants School,CF37 4RD,Primary,Nursery & Infants,English,0,Rhondda Cynon Taf,,0,Dormant,6732144
+956,Tre Uchaf Primary School,SA4 6QB,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6732146
+957,Trealaw County Primary School,CF40 2QW,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6732148
+958,Tredegar Comprehensive School,NP22 4BH,Secondary,Secondary,English,0,Blaenau Gwent,,0,Dormant,6732149
+959,Tredegar Park Primary School,NP10 8WP,Primary,"Nursery, Infants & Juniors",English,0,Newport,,0,Dormant,6732151
+960,Tredegarville C/W Primary,CF24 0JT,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,Church in Wales,0,Dormant,6732152
+961,Tref-y-Rhyg Primary School,CF39 8PR,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6732156
+962,Treffos School,LL59 5SD,,,,0,Isle of Anglesey,,0,Dormant,6732163
+963,Trehopcyn Primary,CF37 2RH,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6732165
+964,Trelai Primary School,CF5 5DY,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6732178
+965,Trelales Primary School,CF32 0LF,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6732179
+966,Trelawnyd,LL18 6DL,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,Church in Wales,0,Dormant,6732181
+967,Trelewis Primary School,CF46 6AH,Primary,"Nursery, Infants & Juniors",English,0,Merthyr Tydfil,,0,Dormant,6732182
+968,Trellech Junior & Infants,NP25 4PA,Primary,Infants & Juniors,English,0,Monmouthshire,,0,Dormant,6732184
+969,Trelogan Primary,CH8 9BZ,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,,0,Dormant,6732185
+970,Tremorfa Nursery,CF24 2TG,Nursery,Nursery,Not Applicable,0,Cardiff,,0,Dormant,6733037
+971,Treorchy Comprehensive School,CF42 6UL,Secondary,Secondary,English with significant Welsh,0,Rhondda Cynon Taf,,0,Dormant,6733047
+972,Treorchy Primary,CF42 6SA,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6733057
+973,Treowen C.P. School,SY16 1NH,Primary,"Nursery, Infants & Juniors",English,0,Powys,,0,Dormant,6733320
+974,Trerobart Primary School,CF37 3EF,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6733321
+975,Trimsaran C.P. School,SA17 4BE,Primary,"Nursery, Infants & Juniors",Welsh,0,Carmarthenshire,,0,Dormant,6733363
+976,Trinant Primary,NP11 3JN,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6733364
+977,Trinity Fields School,CF82 7XW,Special,Special,Not Applicable,0,Caerphilly,,0,Dormant,6733365
+978,Troedyrhiw Community Primary School,CF48 4JQ,Primary,"Nursery, Infants & Juniors",English,0,Merthyr Tydfil,,0,Dormant,6733367
+979,Trowbridge Primary,CF3 1SX,Primary,"Nursery, Infants & Juniors",English,0,Cardiff,,0,Dormant,6733368
+980,Twyn Primary,CF83 1UT,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6733372
+981,Twynyrodyn Community School,CF47 0LW,Primary,"Nursery, Infants & Juniors",English,0,Merthyr Tydfil,,0,Dormant,6733373
+982,Ty Bronllys,LD3 0LU,,,,1,Powys,,0,Dormant,6734060
+983,Ty Coryton,CF14 7EF,,,,1,Cardiff,,0,Dormant,6734067
+984,Ty Dan Y Coed,SA3 5AL,,,,1,Swansea,,0,Dormant,6734068
+985,Ty Dysgu,CF47 9AF,,,,0,Merthyr Tydfil,,0,Dormant,6734069
+986,Ty Gwyn  Education Centres,CF44 8EX,,,,0,Rhondda Cynon Taf,,0,Dormant,6734612
+987,Ty Isaf Infants School,NP11 6EF,Primary,Nursery & Infants,English,0,Caerphilly,,0,Dormant,6735400
+988,Ty Sign Primary School,NP11 6HJ,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6735500
+989,Ty-Gwyn Special School,CF5 5AQ,Special,Special,Not Applicable,0,Cardiff,,0,Dormant,6735501
+990,Tylorstown Primary School,CF43 3HH,Primary,"Nursery, Infants & Juniors",English,0,Rhondda Cynon Taf,,0,Dormant,6737024
+991,Tyn-y-Wern Primary,CF83 8FL,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Active,6742044
+992,Tynewydd Primary School.,NP11 4QZ,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6742045
+993,Tynyrheol Primary School,CF32 8PN,Primary,"Nursery, Infants & Juniors",English,0,Bridgend,,0,Dormant,6742052
+994,Tywyn Primary School,SA12 6JF,Primary,"Nursery, Infants & Juniors",English,0,Neath Port Talbot,,0,Dormant,6742053
+995,Ummul Mumineen Academy,CF11 6NJ,,,,0,Cardiff,,0,Dormant,6742060
+996,Undy Primary School,NP26 3LZ,Primary,"Nursery, Infants & Juniors",English,0,Monmouthshire,,0,Dormant,6742061
+997,Upper Rhymney Primary School,NP22 5EP,Primary,"Nursery, Infants & Juniors",English,0,Caerphilly,,0,Dormant,6742066
+998,Venerable Edward Morgan Rc,CH5 1AS,Primary,"Nursery, Infants & Juniors",English,0,Flintshire,Roman Catholic,0,Dormant,6742070
+999,Victoria Community Primary,LL13 7RP,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,,0,Dormant,6742072
+1000,Victoria Primary School,CF64 2UZ,Primary,"Nursery, Infants & Juniors",English,0,The Vale of Glamorgan,,0,Dormant,6742077
+1001,Wadham College of Science,NP20 4EL,,,,0,Newport,,0,Dormant,6742079
+1002,Waldo Williams Primary School,SA61 1BS,Primary,"Nursery, Infants & Juniors",English,0,Pembrokeshire,,0,Dormant,6742083
+1003,Wat's Dyke County Primary,LL11 2TE,Primary,"Nursery, Infants & Juniors",English,0,Wrexham,,0,Dormant,6742084
+1004,Waun Wen School,SA1 2BZ,Primary,"Nursery, Infants & Juniors",English,0,Swansea,,0,Dormant,6742093

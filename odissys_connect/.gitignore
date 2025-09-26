@@ -1,0 +1,10 @@
+.vagrant
+.venv
+*.pyc
+venv
+__pycache__/
+*.pyc
+.env
+*.env
+./vscode/.vscode/
+.vscode/

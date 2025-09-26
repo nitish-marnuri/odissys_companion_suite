@@ -1,0 +1,12 @@
+/* Container for school name display */
+.school-name-container {
+  gap: 1rem; /* spacing between icon and text */
+  margin-bottom: 1rem;
+}
+
+/* Inner text container for school name */
+.school-name-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px; /* spacing between label and value */
+}

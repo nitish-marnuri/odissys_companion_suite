@@ -1,0 +1,32 @@
+/* Container for full page loader */
+.fullPageLoader {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Error text for school without users or access */
+.errorText {
+  color: red;
+  margin-top: 1rem;
+}
+
+/* Paper component spacing */
+.paperContainer {
+  padding: 1.5rem;
+}
+
+/* Margin top for loaders inside forms */
+.mtMd {
+  margin-top: 1rem;
+}
+
+/* Margin top for title sections */
+.mbLg {
+  margin-bottom: 1rem;
+}
+
+.mbMd {
+  margin-bottom: 1rem;
+}

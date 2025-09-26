@@ -1,0 +1,15 @@
+
+
+.centerIcons {
+    display: flex;
+    align-items: center;
+}
+
+.icon {
+    transition: transform 0.3s ease-in-out;
+    cursor: pointer;
+
+    &[data-open="true"] {
+        transform: scaleX(-1);
+    }
+}

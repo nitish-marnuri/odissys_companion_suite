@@ -1,0 +1,42 @@
+
+.info-row-compact {
+  min-width: 180px;
+  flex: 1;
+  padding: 4px 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.info-row-compact .label {
+  font-weight: 500;
+  font-size: 0.875rem; 
+}
+
+.info-row-compact .value {
+  font-size: 0.875rem;
+  color: #6c757d; 
+}
+
+.loader-center {
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.action-button {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  border-radius: 6px; /* less round */
+  font-size: 0.875rem;
+  padding: 6px 16px;
+}
+
+.admin-review-title {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.flex-gap-md {
+  gap: 12px;
+  margin-bottom: 0.75rem;
+}

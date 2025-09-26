@@ -1,0 +1,103 @@
+services:
+  laravel_db:
+    container_name: laravel_db
+    image: mariadb:10.6
+    environment:
+      MYSQL_ROOT_PASSWORD: rootroot
+      MYSQL_DATABASE: odissys
+      MYSQL_ROOT_HOST: '%'
+    ports:
+      - "3307:3306"
+    networks:
+      - app_network
+
+  php:
+    container_name: laravel_web
+    build:
+      context: php/ 
+      target: dev
+      args:
+        HOST_UID: 1000
+        HOST_GID: 1000
+    environment:
+      DB_HOST: laravel_db
+      DB_PORT: 3306
+      DB_NAME: odissys
+      DB_USER: root
+      DB_PASSWORD: rootroot
+    ports:
+      - "80:80"
+    volumes:
+      - "./php:/var/www"
+    restart: unless-stopped
+    healthcheck:
+      disable: true
+    depends_on:
+      - laravel_db
+    networks:
+      - app_network
+
+  django_db:
+    container_name: django_db
+    image: mariadb:10.6
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: odissys 
+      MYSQL_ROOT_HOST: '%'
+    ports:
+      - "3308:3306"
+    networks:
+      - app_network
+
+  django_web:
+    container_name: django_web
+    build:
+      context: odissys_connect/
+    volumes:
+      - ./odissys_connect:/app
+    ports:
+      - "8000:8000"
+    depends_on:
+      - django_db
+    environment:
+      DB_NAME: odissys
+      DB_USER: root
+      DB_PASSWORD: root
+      DB_HOST: django_db
+      DB_PORT: 3306
+      PHP_API_BASE_URL: "http://laravel_web:80/api"
+      LARAVEL_ADMIN_EMAIL: admin@admin.org
+      LARAVEL_ADMIN_PASSWORD: rootroot
+    networks:
+      - app_network
+
+  react:
+    container_name: react_app
+    build:
+      context: dashboard/frontend
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./dashboard/frontend:/app
+      - /app/node_modules
+    environment:
+      - NODE_ENV=development
+      - VITE_DJANGO_API_URL=http://localhost:8000
+    stdin_open: true
+    tty: true
+    depends_on:
+      - django_web
+      - php
+    networks:
+      - app_network
+
+networks:
+  app_network:
+    driver: bridge
+    driver_opts:
+      com.docker.network.bridge.enable_icc: "true"
+      com.docker.network.driver.mtu: 1450
+    ipam:
+      config:
+        - subnet: 172.21.0.0/16
+          gateway: 172.21.0.1

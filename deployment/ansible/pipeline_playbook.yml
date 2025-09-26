@@ -1,0 +1,10 @@
+---
+- name: Setup Jenkins docker instance on VM
+  hosts: all
+  become: true
+  vars:
+    environment_type: pipeline
+  roles:
+    - dependencies
+    - docker
+    - storage

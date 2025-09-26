@@ -1,0 +1,31 @@
+.bulk-upload-container {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.bulk-upload-paper {
+  min-width: 400px;
+  padding: 30px;
+  margin-top: 30px;
+}
+
+.bulk-upload-title {
+  text-align: center;
+}
+
+.bulk-upload-subtitle {
+  color: #6b7280; /* dimmed text */
+  font-size: 0.875rem; /* sm */
+  text-align: center;
+  margin-top: 5px;
+}
+
+.bulk-upload-group {
+  margin-top: 16px; /* equivalent to mt="md" */
+}
+
+.bulk-upload-group-right {
+  margin-top: 32px; /* equivalent to mt="lg" */
+  display: flex;
+  justify-content: flex-end;
+}

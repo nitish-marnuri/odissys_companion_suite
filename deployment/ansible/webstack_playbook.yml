@@ -1,0 +1,9 @@
+---
+- name: Setup containerised webstack on VM
+  hosts: all
+  become: true
+  vars:
+    environment_type: webstack
+  roles:
+    - dependencies
+    - docker

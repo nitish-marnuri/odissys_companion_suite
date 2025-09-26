@@ -1,0 +1,89 @@
+.table-wrapper {
+    overflow-x: auto;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    border-radius: 6px;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  
+  thead {
+    background-color: #adb1b5;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: #0c0e11;
+  }
+  
+  th, td {
+    padding: 12px 16px;
+    border: 1px solid #e5e7eb;
+  }
+  
+  td {
+    color: #374151;
+  }
+  
+  .status {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    display: inline-block;
+  }
+  
+  .status.pending {
+    background-color: #fef3c7;
+    color: #92400e;
+  }
+  
+  .status.approved {
+    background-color: #d1fae5;
+    color: #065f46;
+  }
+  
+  .status.changes_requested {
+    background-color: #fee2e2;
+    color: #991b1b;
+  }
+
+  .status.reject {
+    background-color: #fee2e2;
+    color: #991b1b;
+  }
+  
+  button {
+    font-size: 13px;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    margin: 0 4px;
+  }
+  
+  button.approve {
+    background-color: #10b981;
+  }
+  
+  button.approve:hover {
+    background-color: #059669;
+  }
+  
+  button.reject {
+    background-color: #ef4444;
+  }
+  
+  button.reject:hover {
+    background-color: #dc2626;
+  }
+
+  button.request-changes {
+    background-color: #f4a454;
+  }
+  
+  button.request-changes:hover {
+    background-color: #fa7e02;
+  }

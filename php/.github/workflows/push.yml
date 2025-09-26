@@ -1,0 +1,48 @@
+name: push
+
+on: push
+
+jobs:
+  pest:
+    name: Pest
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v2
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+      - run: composer install --no-interaction --prefer-dist
+      - run: vendor/bin/pest
+
+  larastan:
+    name: Larastan
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v2
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+      - run: composer install --no-interaction --prefer-dist
+      - run: vendor/bin/phpstan analyse
+
+  pint:
+    name: Pint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v2
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+      - run: composer install --no-interaction --prefer-dist
+      - run: vendor/bin/pint --test
+
+  deploy:
+      name: Deploy
+      if: ${{ github.ref == 'refs/heads/main' }}
+      needs:
+        - pest
+        - larastan
+        - pint
+      runs-on: ubuntu-latest
+      steps:
+        - run: curl https://forge.laravel.com/servers/548377/sites/1609290/deploy/http?token=${{ secrets.FORGE_DEPLOY_TOKEN }}

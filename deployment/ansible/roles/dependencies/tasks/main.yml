@@ -1,0 +1,67 @@
+---
+
+- name: Update all packages using dnf
+  ansible.builtin.dnf:
+    name: "*"
+    state: latest
+  register: output
+  poll: 0
+
+- name: Download Docker repository file
+  ansible.builtin.get_url:
+    url: https://download.docker.com/linux/centos/docker-ce.repo
+    dest: /etc/yum.repos.d/docker-ce.repo
+    mode: '0644'
+
+- name: Enable Docker CE stable repository
+  community.general.dnf_config_manager:
+    name: docker-ce-stable
+    state: enabled
+
+- name: Install pipeline-specific software
+  ansible.builtin.dnf:
+    name:
+      - php
+      - java-{{ java_version }}-openjdk
+    state: latest
+  when: environment_type == "pipeline"
+
+- name: Install common software
+  ansible.builtin.dnf:
+    name:
+      - expect
+      - wget
+      - unzip
+      - python{{ python_version }}
+      - httpd
+      - python-pip
+      - docker-ce
+      - docker-ce-cli
+      - containerd.io
+    state: latest
+
+- name: Create directory for docker compose
+  ansible.builtin.file:
+    path: /usr/local/lib/docker/cli-plugins
+    state: directory
+    mode: '0755'
+
+- name: Download Docker Compose binary
+  ansible.builtin.get_url:
+    url: "https://github.com/docker/compose/releases/download/v2.39.1/docker-compose-linux-x86_64"
+    dest: "/usr/local/lib/docker/cli-plugins/docker-compose"
+    mode: '0755'
+    owner: root
+    group: root
+
+- name: Start and enable Docker service
+  ansible.builtin.systemd:
+    name: docker
+    state: started
+    enabled: true 
+
+- name: Add user to docker group
+  ansible.builtin.user:
+    name: "{{ ansible_user }}"
+    groups: docker
+    append: true 
